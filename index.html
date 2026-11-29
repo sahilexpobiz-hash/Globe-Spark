@@ -385,6 +385,7 @@
     }
 
     .nav-inner {
+      position: relative;
       min-height: 74px;
       display: flex;
       align-items: center;
@@ -403,8 +404,16 @@
       text-decoration: none;
     }
 
-    .nav-brand b {
-      color: var(--cobalt);
+    .nav-brand img {
+      width: 45px;
+      height: 45px;
+      flex: 0 0 45px;
+      object-fit: contain;
+      border-radius: 50%;
+    }
+
+    .footer-brand .nav-brand {
+      font-size: 22px;
     }
 
     .nav-menu {
@@ -2126,6 +2135,17 @@
         display: none !important;
       }
     }
+    @media (min-width: 769px) and (max-width: 960px) {
+      .nav-menu {
+        gap: 12px;
+      }
+      .nav-menu a {
+        font-size: 13px;
+      }
+      .nav-menu .btn-nav-cta {
+        padding: 9px 14px;
+      }
+    }
 
     @media (min-width: 700px) and (max-aspect-ratio: 51/50) {
       .signal-stage-wrap {
@@ -2464,26 +2484,21 @@
 
   <!-- Main Navigation -->
   <header class="main-nav">
-  <div class="container nav-inner">
-    <a class="nav-brand" href="index.html">
-      <img src="https://i.ibb.co/1GKxQwGr/Globe-Spark-Circular-Tech-Badge.png"
-           alt="GlobeSpark Logo"
-           style="height: 45px; width: 45px; object-fit: contain; border-radius: 50%;">
-
-      <span>GlobeSpark<b>.</b></span>
-    </a>
-  </div>
-</header>
-        <span>GlobeSpark<b>.</b></span>
+    <div class="container nav-inner">
+      <a class="nav-brand" href="index.html" aria-label="Globe Spark home">
+        <img src="https://i.ibb.co/1GKxQwGr/Globe-Spark-Circular-Tech-Badge.png"
+             alt="Globe Spark logo"
+             width="45" height="45">
+        <span>Globe Spark</span>
       </a>
-      <nav class="nav-menu">
+      <nav class="nav-menu" id="primary-navigation" aria-label="Main navigation">
         <a href="index.html" class="active">Home</a>
         <a href="services.html">Services</a>
         <a href="why.html">Why Us</a>
         <a href="process.html">Process</a>
         <a href="team.html">Team</a>
         <a href="contact.html">Contact</a>
-        <span class="has-dropdown">
+        <div class="has-dropdown">
           <a href="locations.html">Locations</a>
           <ul class="dropdown">
             <li><a href="locations.html">All Locations</a></li>
@@ -2492,11 +2507,12 @@
             <li><a href="solan.html">Solan</a></li>
             <li><a href="hamirpur.html">Hamirpur</a></li>
           </ul>
-        </span>
+        </div>
         <a class="btn-nav-cta" href="contact.html">Get Free Audit →</a>
       </nav>
-      <button class="nav-toggle" onclick="toggleMobNav()" aria-label="Menu">
-        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <button class="nav-toggle" type="button" onclick="toggleMobNav()"
+              aria-label="Open navigation menu" aria-controls="primary-navigation" aria-expanded="false">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
           <line x1="3" y1="12" x2="21" y2="12" />
           <line x1="3" y1="6" x2="21" y2="6" />
           <line x1="3" y1="18" x2="21" y2="18" />
@@ -2504,7 +2520,6 @@
       </button>
     </div>
   </header>
-
   <main id="top">
     <!-- 2. Modern Hero Container & Video Background with Marketing Content -->
     <div class="modern-hero-wrap">
@@ -3107,9 +3122,9 @@
     <div class="container footer-top">
       <div class="footer-brand">
         <a class="nav-brand" href="#top">
-          <img src="https://ibb.co/23PBhf3v" alt="GlobeSpark Logo"
-            style="height: 38px; width: auto; object-fit: contain;">
-          <span>GlobeSpark<b>.</b></span>
+          <img src="https://i.ibb.co/1GKxQwGr/Globe-Spark-Circular-Tech-Badge.png" alt="Globe Spark logo"
+            width="45" height="45">
+          <span>Globe Spark</span>
         </a>
         <p>Results-driven SEO & digital growth agency headquartered in Kangra, Himachal Pradesh. Helping ambitious
           businesses win online.</p>
@@ -3209,37 +3224,6 @@
             easing: 'easeOutQuad',
             duration: 300
           });
-        }
-      }
-    }
-
-    // Mobile Menu Toggle
-    function toggleMobNav() {
-      const menu = document.querySelector('.nav-menu');
-      if (menu) {
-        const isShown = menu.style.display === 'flex';
-        if (isShown) {
-          menu.style.display = 'none';
-        } else {
-          menu.style.display = 'flex';
-          menu.style.flexDirection = 'column';
-          menu.style.position = 'absolute';
-          menu.style.top = '80px';
-          menu.style.left = '0';
-          menu.style.right = '0';
-          menu.style.background = '#fff';
-          menu.style.padding = '24px';
-          menu.style.borderBottom = '1px solid #E2E8F0';
-          menu.style.boxShadow = '0 10px 30px rgba(0,0,0,0.1)';
-          if (window.anime) {
-            anime({
-              targets: menu,
-              opacity: [0, 1],
-              translateY: [-10, 0],
-              easing: 'easeOutQuad',
-              duration: 250
-            });
-          }
         }
       }
     }
