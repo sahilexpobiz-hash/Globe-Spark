@@ -58,3 +58,20 @@ footer{background:#090f1c;color:rgba(255,255,255,.6);padding:72px 0 30px;border-
 .blog-hero .blog-hero-title{margin:0 auto 20px;font-size:clamp(34px,4.8vw,60px);line-height:1.06;letter-spacing:-.05em}
 .blog-hero .blog-hero-title span{background:linear-gradient(135deg,#60a5fa 0%,#22d3ee 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
 #latest-guides{scroll-margin-top:96px}
+
+
+/* Blog hero motion: ambient depth plus a short, staggered content reveal. */
+.blog-hero-bg{background-size:170% 170%;animation:blogGradientDrift 16s ease-in-out infinite alternate}
+.blog-hero-glow{animation:blogGlowDrift 9s ease-in-out infinite alternate}
+.blog-hero::after{animation:blogHaloFloat 11s ease-in-out infinite alternate}
+.blog-hero-badge{animation:blogHeroRise .65s .04s cubic-bezier(.2,.7,.3,1) both}
+.blog-hero-title{animation:blogHeroRise .72s .14s cubic-bezier(.2,.7,.3,1) both}
+.blog-hero-sub{animation:blogHeroRise .72s .26s cubic-bezier(.2,.7,.3,1) both}
+.blog-hero-actions{animation:blogHeroRise .72s .38s cubic-bezier(.2,.7,.3,1) both}
+.blog-hero-stats{animation:blogHeroRise .72s .5s cubic-bezier(.2,.7,.3,1) both}
+.blog-hero-btn-primary,.blog-hero-btn-secondary{transition:transform .2s cubic-bezier(.2,.7,.3,1),background .2s ease,box-shadow .2s ease}
+@keyframes blogGradientDrift{0%{background-position:0% 45%}100%{background-position:100% 55%}}
+@keyframes blogGlowDrift{0%{transform:translateX(-50%) translateY(-10px) scale(.92);opacity:.72}100%{transform:translateX(-50%) translateY(18px) scale(1.08);opacity:1}}
+@keyframes blogHaloFloat{0%{transform:translateY(0) scale(.96);opacity:.72}100%{transform:translateY(-24px) scale(1.04);opacity:1}}
+@keyframes blogHeroRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.blog-hero-bg,.blog-hero-glow,.blog-hero::after,.blog-hero-badge,.blog-hero-title,.blog-hero-sub,.blog-hero-actions,.blog-hero-stats,.blog-badge-pulse{animation:none!important}.blog-hero-btn-primary,.blog-hero-btn-secondary{transition:none}}
