@@ -48,7 +48,11 @@
   </header>
   <main>
     <section class="blog-hero" aria-labelledby="blog-hero-title">
-      <div class="blog-hero-bg" aria-hidden="true"></div>
+      <div class="blog-hero-bg" aria-hidden="true">
+        <video class="blog-hero-video" loop muted playsinline preload="none" aria-hidden="true">
+          <source src="https://d8j0ntlcm91z4.cloudfront.net/user_38xzZboKViGWJOttwIXH07lWA1P/hf_20260505_101331_74f9b798-3f00-4e86-8a01-377aa16ffeaa.mp4" type="video/mp4">
+        </video>
+      </div>
       <div class="blog-hero-glow" aria-hidden="true"></div>
       <div class="container blog-hero-content">
         <div class="blog-hero-badge"><span class="blog-badge-pulse" aria-hidden="true"></span>Globe Spark Journal</div>
@@ -112,6 +116,22 @@
         button.setAttribute('aria-expanded', 'false');
       }
     }));
+    const heroVideo = document.querySelector('.blog-hero-video');
+    const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
+    function syncHeroVideoMotion() {
+      if (!heroVideo) return;
+      if (motionPreference.matches) {
+        heroVideo.pause();
+        return;
+      }
+      heroVideo.play().catch(() => {});
+    }
+    syncHeroVideoMotion();
+    if (motionPreference.addEventListener) {
+      motionPreference.addEventListener('change', syncHeroVideoMotion);
+    } else {
+      motionPreference.addListener(syncHeroVideoMotion);
+    }
   </script>
 </body>
 </html>

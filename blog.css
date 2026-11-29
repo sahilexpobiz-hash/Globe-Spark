@@ -75,3 +75,6 @@ footer{background:#090f1c;color:rgba(255,255,255,.6);padding:72px 0 30px;border-
 @keyframes blogHaloFloat{0%{transform:translateY(0) scale(.96);opacity:.72}100%{transform:translateY(-24px) scale(1.04);opacity:1}}
 @keyframes blogHeroRise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:translateY(0)}}
 @media(prefers-reduced-motion:reduce){.blog-hero-bg,.blog-hero-glow,.blog-hero::after,.blog-hero-badge,.blog-hero-title,.blog-hero-sub,.blog-hero-actions,.blog-hero-stats,.blog-badge-pulse{animation:none!important}.blog-hero-btn-primary,.blog-hero-btn-secondary{transition:none}}
+
+.blog-hero-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.24;filter:contrast(1.06) saturate(.82);pointer-events:none}
+@media(prefers-reduced-motion:reduce){.blog-hero-video{display:none}}
