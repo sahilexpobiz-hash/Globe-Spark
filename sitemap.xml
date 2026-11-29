@@ -11,4 +11,10 @@
   <url><loc>https://globe-spark.vercel.app/shimla.html</loc></url>
   <url><loc>https://globe-spark.vercel.app/solan.html</loc></url>
   <url><loc>https://globe-spark.vercel.app/hamirpur.html</loc></url>
+  <!-- Blog index -->
+  <url><loc>https://globe-spark.vercel.app/blog.html</loc></url>
+  <!-- Blog posts -->
+  <url><loc>https://globe-spark.vercel.app/blog/local-seo-himachal-businesses.html</loc></url>
+  <url><loc>https://globe-spark.vercel.app/blog/google-business-profile-checklist.html</loc></url>
+  <url><loc>https://globe-spark.vercel.app/blog/technical-seo-checklist.html</loc></url>
 </urlset>

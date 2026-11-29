@@ -36,6 +36,13 @@
 - [Leadership & Team](https://globe-spark.vercel.app/team.html): Senior SEO strategists, performance marketers, web architects, and CRO specialists.
 - [Contact & Free Audit](https://globe-spark.vercel.app/contact.html): Request a complimentary comprehensive SEO & digital growth audit valued at ₹5,000.
 
+## Blog & Practical Guides
+
+- [Globe Spark Blog](https://globe-spark.vercel.app/blog.html): Practical SEO and digital growth guides for small businesses.
+- [Local SEO for Himachal Businesses](https://globe-spark.vercel.app/blog/local-seo-himachal-businesses.html): A local search starter plan based on genuine services and locations.
+- [Google Business Profile Checklist](https://globe-spark.vercel.app/blog/google-business-profile-checklist.html): A policy-aware checklist for accurate business profile information.
+- [Small-Business Technical SEO Checklist](https://globe-spark.vercel.app/blog/technical-seo-checklist.html): Nine checks for crawl access, indexing, canonical URLs, and sitemap hygiene.
+
 ## Verified Contact Information
 
 - Agency Name: GlobeSpark Digital Agency
