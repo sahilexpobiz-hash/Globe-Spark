@@ -1,55 +1,43 @@
-# GlobeSpark Digital Agency – Premier SEO Agency in India
+# Globe Spark
 
-> GlobeSpark is a leading performance digital marketing and SEO agency in India based in Kangra, Himachal Pradesh. We deliver ROI-focused SEO services in India, technical SEO audits, Google Maps 3-Pack rankings, performance ads, and high-converting web architecture for startups, e-commerce, healthcare, real estate, and local businesses across India.
+> Globe Spark is a digital marketing and SEO agency based in Lagru, Kangra, Himachal Pradesh, India. This file indexes the agency's public website, services, location pages, contact details, and published guides.
 
-## Core Keywords & Organic Search Categories
+## About
 
-- **Primary Search Terms**: SEO agency in India, Digital marketing agency India, Best SEO company in India, SEO services India, SEO agency near me.
-- **Service-Specific Terms**: SEO audit services, On-page SEO services India, Off-page SEO services, Link building services India, Content marketing agency India, Social media marketing agency India, Local SEO services India, Technical SEO services, Keyword research services.
-- **Intent & Long-Tail Searches**: How to rank higher on Google in India, Affordable SEO services for small business India, SEO agency for startups India, Best digital marketing agency for e-commerce, How to improve website ranking on Google, SEO packages for small business India, Local SEO for small business India, SEO company for real estate business.
-- **Industry Solutions**: SEO for e-commerce websites, SEO agency for healthcare business, Digital marketing for real estate, SEO for SaaS companies India, SEO for local businesses India.
-- **Trust & Comparison**: Best SEO agency for small business India, Top digital marketing agencies in India, SEO agency with monthly reporting, SEO agency with no long-term contract.
+Globe Spark's website describes SEO and digital marketing services for businesses, including local and technical SEO, paid advertising, content marketing, web design, and conversion-focused improvements. Service details and current offerings are described on the [Services page](https://globe-spark.vercel.app/services.html).
 
-## Core Capabilities & Services
+## Main pages
 
-- [Search Engine Optimization (SEO)](https://globe-spark.vercel.app/services.html): Technical audits, core web vitals optimization, on-page content optimization, competitive keyword clustering, semantic entity authority, and high-trust white-hat backlink acquisition.
-- [Local SEO & Google Maps Ranking](https://globe-spark.vercel.app/services.html): Google Business Profile (GBP) optimization, local NAP consistency across 50+ local citations, hyper-local geo-tagging, review generation frameworks, and local 3-pack domination.
-- [High-Performance Web Architecture](https://globe-spark.vercel.app/services.html): Fast, conversion-rate-optimized (CRO), mobile-first responsive web applications, modern UI/UX design, custom landing pages, and enterprise static architecture.
-- [Paid Performance Ads (PPC)](https://globe-spark.vercel.app/services.html): Laser-targeted Google Search & Display Ads, Meta (Instagram & Facebook) Ads, retargeting funnels, and high-ROAS lead generation systems.
-- [Content Marketing & Authority Growth](https://globe-spark.vercel.app/services.html): High-intent commercial keyword content hubs, thought leadership articles, and editorial PR distribution.
-- [Industry Growth Specializations](https://globe-spark.vercel.app/services.html): Tourism & hospitality marketing in Dharamshala/Shimla, educational institution marketing in Hamirpur, healthcare & clinic lead gen in Kangra, and industrial B2B growth in Solan.
+- [Home](https://globe-spark.vercel.app/): Agency overview and contact call to action.
+- [Services](https://globe-spark.vercel.app/services.html): SEO and digital marketing service information.
+- [Why Globe Spark](https://globe-spark.vercel.app/why.html): Agency approach and business information.
+- [Process](https://globe-spark.vercel.app/process.html): The website's four-step SEO process.
+- [Team](https://globe-spark.vercel.app/team.html): Team information.
+- [Contact](https://globe-spark.vercel.app/contact.html): Contact methods and audit enquiry.
+- [Locations](https://globe-spark.vercel.app/locations.html): Directory of service-area pages.
 
-## Location & Regional Service Hubs
+## Location pages
 
-- [Dharamshala Hub](https://globe-spark.vercel.app/dharamshala.html): Tourism, boutique hotel, homestay, café, and adventure travel digital growth solutions in Dharamshala & McLeod Ganj.
-- [Shimla Hub](https://globe-spark.vercel.app/shimla.html): Hospitality, luxury resort, travel agency, and retail business SEO and performance marketing in Shimla.
-- [Solan Hub](https://globe-spark.vercel.app/solan.html): Real estate, pharmaceutical, educational institution, and commercial enterprise SEO in Solan & Baddi.
-- [Hamirpur Hub](https://globe-spark.vercel.app/hamirpur.html): Admission lead generation, coaching institute marketing, academy branding, and student enrollment systems in Hamirpur.
-- [All Locations Directory](https://globe-spark.vercel.app/locations.html): Complete index of all service locations across Himachal Pradesh.
+- [Dharamshala](https://globe-spark.vercel.app/dharamshala.html)
+- [Shimla](https://globe-spark.vercel.app/shimla.html)
+- [Solan](https://globe-spark.vercel.app/solan.html)
+- [Hamirpur](https://globe-spark.vercel.app/hamirpur.html)
 
-## Main Navigation & Resources
+## Blog and guides
 
-- [Home](https://globe-spark.vercel.app/): Digital agency overview, core value proposition, growth metrics, and audit request.
-- [Services Directory](https://globe-spark.vercel.app/services.html): Full breakdown of core service categories and technical deliverables.
-- [Why GlobeSpark](https://globe-spark.vercel.app/why.html): Transparent KPIs, zero lock-in contracts, senior team execution, and proven ROI metrics.
-- [Our 4-Phase Process](https://globe-spark.vercel.app/process.html): Systematic 4-step framework - 1. Audit & Discovery, 2. Strategic Blueprint, 3. Execution & Optimization, 4. Reporting & Scale.
-- [Leadership & Team](https://globe-spark.vercel.app/team.html): Senior SEO strategists, performance marketers, web architects, and CRO specialists.
-- [Contact & Free Audit](https://globe-spark.vercel.app/contact.html): Request a complimentary comprehensive SEO & digital growth audit valued at ₹5,000.
+- [Blog](https://globe-spark.vercel.app/blog.html): Published SEO and digital marketing guides.
+- [Local SEO for Himachal Businesses](https://globe-spark.vercel.app/blog/local-seo-himachal-businesses.html)
+- [Google Business Profile Checklist](https://globe-spark.vercel.app/blog/google-business-profile-checklist.html)
+- [Technical SEO Checklist](https://globe-spark.vercel.app/blog/technical-seo-checklist.html)
 
-## Blog & Practical Guides
+## Contact details
 
-- [Globe Spark Blog](https://globe-spark.vercel.app/blog.html): Practical SEO and digital growth guides for small businesses.
-- [Local SEO for Himachal Businesses](https://globe-spark.vercel.app/blog/local-seo-himachal-businesses.html): A local search starter plan based on genuine services and locations.
-- [Google Business Profile Checklist](https://globe-spark.vercel.app/blog/google-business-profile-checklist.html): A policy-aware checklist for accurate business profile information.
-- [Small-Business Technical SEO Checklist](https://globe-spark.vercel.app/blog/technical-seo-checklist.html): Nine checks for crawl access, indexing, canonical URLs, and sitemap hygiene.
-
-## Verified Contact Information
-
-- Agency Name: GlobeSpark Digital Agency
-- Phone / WhatsApp: +91 82197 97895
+- Website: https://globe-spark.vercel.app/
+- Phone and WhatsApp: +91 82197 97895; [WhatsApp](https://wa.me/918219797895)
 - Email: globeespark@gmail.com
-- Head Office: Lagru, Kangra, Himachal Pradesh 176001, India
-- Hours: Monday - Saturday, 9:00 AM - 7:00 PM IST
-- Official Website: https://globe-spark.vercel.app/
-- Full Knowledge Export: https://globe-spark.vercel.app/llms-full.txt
-- XML Sitemap: https://globe-spark.vercel.app/sitemap.xml
+- Address shown in the website's business information: Lagru, Kangra, Himachal Pradesh 176001, India.
+
+## Technical resources
+
+- [XML sitemap](https://globe-spark.vercel.app/sitemap.xml)
+- [robots.txt](https://globe-spark.vercel.app/robots.txt)
