@@ -11,9 +11,9 @@ Globe Spark's website describes SEO and digital marketing services for businesse
 - [Home](https://globe-spark.vercel.app/): Agency overview and contact call to action.
 - [Services](https://globe-spark.vercel.app/services.html): SEO and digital marketing service information.
 - [Why Globe Spark](https://globe-spark.vercel.app/why.html): Agency approach and business information.
-- [Process](https://globe-spark.vercel.app/process.html): The website's four-step SEO process.
+- [Process](https://globe-spark.vercel.app/process.html): The website's four-stage SEO process; scope and timing depend on the agreed project.
 - [Team](https://globe-spark.vercel.app/team.html): Team information.
-- [Contact](https://globe-spark.vercel.app/contact.html): Contact methods and audit enquiry.
+- [Contact](https://globe-spark.vercel.app/contact.html): Contact methods and an enquiry form.
 - [Locations](https://globe-spark.vercel.app/locations.html): Directory of service-area pages.
 
 ## Location pages
@@ -29,6 +29,7 @@ Globe Spark's website describes SEO and digital marketing services for businesse
 - [Local SEO for Himachal Businesses](https://globe-spark.vercel.app/blog/local-seo-himachal-businesses.html)
 - [Google Business Profile Checklist](https://globe-spark.vercel.app/blog/google-business-profile-checklist.html)
 - [Technical SEO Checklist](https://globe-spark.vercel.app/blog/technical-seo-checklist.html)
+- [Website Redesign SEO Checklist](https://globe-spark.vercel.app/blog/website-redesign-seo-checklist.html)
 
 ## Contact details
 

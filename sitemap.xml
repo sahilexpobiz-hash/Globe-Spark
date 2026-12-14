@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://globe-spark.vercel.app/</loc></url>
-  <url><loc>https://globe-spark.vercel.app/services.html</loc></url>
-  <url><loc>https://globe-spark.vercel.app/why.html</loc></url>
-  <url><loc>https://globe-spark.vercel.app/process.html</loc></url>
-  <url><loc>https://globe-spark.vercel.app/team.html</loc></url>
-  <url><loc>https://globe-spark.vercel.app/contact.html</loc></url>
-  <url><loc>https://globe-spark.vercel.app/locations.html</loc></url>
-  <url><loc>https://globe-spark.vercel.app/dharamshala.html</loc></url>
-  <url><loc>https://globe-spark.vercel.app/shimla.html</loc></url>
-  <url><loc>https://globe-spark.vercel.app/solan.html</loc></url>
-  <url><loc>https://globe-spark.vercel.app/hamirpur.html</loc></url>
+  <url><loc>https://globe-spark.vercel.app/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://globe-spark.vercel.app/services.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://globe-spark.vercel.app/why.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://globe-spark.vercel.app/process.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://globe-spark.vercel.app/team.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://globe-spark.vercel.app/contact.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://globe-spark.vercel.app/locations.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://globe-spark.vercel.app/dharamshala.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://globe-spark.vercel.app/shimla.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://globe-spark.vercel.app/solan.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://globe-spark.vercel.app/hamirpur.html</loc><lastmod>2026-12-14</lastmod></url>
   <!-- Blog index -->
-  <url><loc>https://globe-spark.vercel.app/blog.html</loc></url>
+  <url><loc>https://globe-spark.vercel.app/blog.html</loc><lastmod>2026-12-14</lastmod></url>
   <!-- Blog posts -->
-  <url><loc>https://globe-spark.vercel.app/blog/local-seo-himachal-businesses.html</loc></url>
-  <url><loc>https://globe-spark.vercel.app/blog/google-business-profile-checklist.html</loc></url>
-  <url><loc>https://globe-spark.vercel.app/blog/technical-seo-checklist.html</loc></url>
-  <url><loc>https://globe-spark.vercel.app/blog/website-redesign-seo-checklist.html</loc></url>
+  <url><loc>https://globe-spark.vercel.app/blog/local-seo-himachal-businesses.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://globe-spark.vercel.app/blog/google-business-profile-checklist.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://globe-spark.vercel.app/blog/technical-seo-checklist.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://globe-spark.vercel.app/blog/website-redesign-seo-checklist.html</loc><lastmod>2026-12-14</lastmod></url>
 </urlset>
