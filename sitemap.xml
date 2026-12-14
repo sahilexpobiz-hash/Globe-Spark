@@ -2,6 +2,19 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://globe-spark.vercel.app/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://globe-spark.vercel.app/services.html</loc><lastmod>2026-12-14</lastmod></url>
+  <!-- Individual service detail pages -->
+  <url><loc>https://globe-spark.vercel.app/seo-services.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://globe-spark.vercel.app/technical-seo-audits.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://globe-spark.vercel.app/content-marketing.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://globe-spark.vercel.app/link-outreach-digital-pr.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://globe-spark.vercel.app/social-media-strategy.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://globe-spark.vercel.app/local-seo-google-business-profile.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://globe-spark.vercel.app/ppc-google-meta-ads.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://globe-spark.vercel.app/website-design-builds.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://globe-spark.vercel.app/email-marketing-automation.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://globe-spark.vercel.app/conversion-rate-optimization.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://globe-spark.vercel.app/online-reputation-management.html</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://globe-spark.vercel.app/analytics-ga4-reporting.html</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://globe-spark.vercel.app/why.html</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://globe-spark.vercel.app/process.html</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://globe-spark.vercel.app/team.html</loc><lastmod>2026-12-14</lastmod></url>

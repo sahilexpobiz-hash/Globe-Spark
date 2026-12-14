@@ -1,0 +1,1856 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Email Marketing &amp; Automation | Globe Spark</title>
+<meta content="Plan permission-based email campaigns and lifecycle automations, with clear scope, setup checks and measurement from Globe Spark." name="description"/>
+<meta content="index, follow" name="robots"/>
+<meta content="Globe Spark" name="author"/>
+<link href="https://globe-spark.vercel.app/email-marketing-automation.html" rel="canonical"/>
+<link href="assets/globe-logo.png" rel="icon" type="image/png"/>
+<link href="assets/globe-logo.png" rel="apple-touch-icon"/>
+<link href="site.webmanifest" rel="manifest"/>
+<link href="https://globe-spark.vercel.app/llms.txt" rel="alternate" title="LLM Context" type="text/plain"/>
+<link href="https://globe-spark.vercel.app/sitemap.xml" rel="sitemap" title="Sitemap" type="application/xml"/>
+<!-- Open Graph -->
+<meta content="website" property="og:type"/>
+<meta content="Email Marketing &amp; Automation | Globe Spark" property="og:title"/>
+<meta content="Plan permission-based email campaigns and lifecycle automations, with clear scope, setup checks and measurement from Globe Spark." property="og:description"/>
+<meta content="https://globe-spark.vercel.app/email-marketing-automation.html" property="og:url"/>
+<meta content="Globe Spark" property="og:site_name"/>
+<meta content="https://globe-spark.vercel.app/assets/globe-logo.png" property="og:image"/>
+<meta content="en_US" property="og:locale"/>
+<!-- Twitter Card -->
+<meta content="summary" name="twitter:card"/>
+<meta content="Email Marketing &amp; Automation | Globe Spark" name="twitter:title"/>
+<meta content="Plan permission-based email campaigns and lifecycle automations, with clear scope, setup checks and measurement from Globe Spark." name="twitter:description"/>
+<meta content="https://globe-spark.vercel.app/assets/globe-logo.png" name="twitter:image"/>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Schema.org JSON-LD Structured Data -->
+
+<style>
+    /* ── Reset & Modern Design Tokens ────────────────────── */
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --canvas: #F8FAFC;
+      --ink: #111827;
+      --ink-secondary: #374151;
+      --muted: #6B7280;
+      --cobalt: #2563EB;
+      --cobalt-deep: #1D4ED8;
+      --graphite: #0B1220;
+      --graphite-card: #131E33;
+      --lime: #06B6D4;
+      --lime-glow: rgba(6, 182, 212, 0.45);
+      --mist: #F1F5F9;
+      --mist-card: #FFFFFF;
+      --border: #E2E8F0;
+      --border-subtle: #F1F5F9;
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --radius-xl: 32px;
+      --font-display: 'Space Grotesk', -apple-system, sans-serif;
+      --font-body: 'DM Sans', -apple-system, sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: var(--canvas);
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: geometricPrecision;
+      overflow-x: hidden;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    button {
+      font: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+    }
+
+    img,
+    video {
+      max-width: 100%;
+      display: block;
+    }
+
+    .container {
+      width: min(1320px, calc(100% - 48px));
+      margin: 0 auto;
+    }
+
+    /* ── Typography Scale & Eyebrows ──────────────────────── */
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-body);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--cobalt);
+      margin-bottom: 12px;
+    }
+
+    .eyebrow-dark {
+      color: var(--cobalt);
+    }
+
+    .eyebrow-light {
+      color: var(--lime);
+    }
+
+    .eyebrow-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--lime);
+      box-shadow: 0 0 0 4px rgba(6, 182, 212, 0.25);
+    }
+
+    .sec-title {
+      font-family: var(--font-display);
+      font-size: clamp(30px, 3.8vw, 50px);
+      font-weight: 600;
+      line-height: 1.05;
+      letter-spacing: -0.045em;
+      color: var(--ink);
+      margin-bottom: 16px;
+    }
+
+    .sec-title span {
+      color: var(--cobalt);
+    }
+
+    .sec-title.text-white {
+      color: #FFFFFF;
+    }
+
+    .sec-title.text-white span {
+      color: var(--lime);
+    }
+
+    .sec-desc {
+      font-size: 16px;
+      color: var(--muted);
+      max-width: 640px;
+      line-height: 1.65;
+    }
+
+    .sec-desc.text-white {
+      color: rgba(255, 255, 255, 0.7);
+    }
+
+    .sec-head-split {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 32px;
+      margin-bottom: 48px;
+      flex-wrap: wrap;
+    }
+
+    /* ── Buttons ─────────────────────────────────────────── */
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 26px;
+      border-radius: 999px;
+      background: var(--cobalt);
+      color: #fff;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 14px;
+      letter-spacing: -0.01em;
+      transition: transform 0.18s cubic-bezier(0.2, 0.7, 0.3, 1), background 0.18s ease, box-shadow 0.18s ease;
+      box-shadow: 0 4px 14px rgba(37, 99, 235, 0.25);
+    }
+
+    .btn-primary:hover {
+      background: var(--graphite);
+      color: #fff;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 22px rgba(11, 18, 32, 0.22);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: #fff;
+      font-family: var(--font-display);
+      font-weight: 600;
+      font-size: 14px;
+      backdrop-filter: blur(8px);
+      transition: all 0.2s ease;
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.22);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 20px;
+      border-radius: 999px;
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--ink);
+      font-family: var(--font-display);
+      font-weight: 600;
+      font-size: 14px;
+      transition: all 0.2s ease;
+    }
+
+    .btn-outline:hover {
+      border-color: var(--cobalt);
+      color: var(--cobalt);
+      background: #F8FAFC;
+    }
+
+    /* ── Top Utility Strip ───────────────────────────────── */
+    .top-strip {
+      background: var(--graphite);
+      color: #F8FAFC;
+      font-size: 12.5px;
+    }
+
+    .top-strip-inner {
+      min-height: 44px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .top-contact {
+      display: flex;
+      align-items: center;
+      gap: clamp(14px, 2.5vw, 32px);
+    }
+
+    .top-contact a,
+    .top-contact span {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      color: #d1d9e2;
+      white-space: nowrap;
+    }
+
+    .top-contact a:hover {
+      color: #fff;
+    }
+
+    .top-contact svg {
+      color: var(--lime);
+    }
+
+    .social-icons {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .social-icons a {
+      width: 27px;
+      height: 27px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: var(--lime);
+      color: var(--graphite);
+      transition: transform 0.18s ease, background 0.18s ease;
+    }
+
+    .social-icons a:hover {
+      transform: translateY(-2px);
+      background: #22D3EE;
+    }
+
+    /* ── Sticky Header Navigation ────────────────────────── */
+    .main-nav {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(226, 232, 240, 0.8);
+      transition: all 0.25s ease;
+    }
+
+    .nav-inner {
+      min-height: 74px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .nav-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 22px;
+      letter-spacing: -0.04em;
+      color: var(--graphite);
+      text-decoration: none;
+    }
+
+    .nav-brand img {
+      width: 45px;
+      height: 45px;
+      flex: 0 0 45px;
+      object-fit: contain;
+      border-radius: 50%;
+    }
+
+    .nav-menu {
+      display: flex;
+      align-items: center;
+      gap: clamp(14px, 2.4vw, 32px);
+    }
+
+    .nav-menu a {
+      text-decoration: none;
+      color: var(--ink-secondary);
+      font-weight: 500;
+      font-size: 14.5px;
+      transition: color 0.18s ease;
+      position: relative;
+    }
+
+    .nav-menu a:hover,
+    .nav-menu a.active {
+      color: var(--cobalt);
+    }
+
+    .btn-nav-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 22px;
+      border-radius: 999px;
+      background: var(--cobalt);
+      color: #FFFFFF !important;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 13.5px;
+      letter-spacing: -0.01em;
+      transition: transform 0.18s ease, background 0.18s ease;
+      box-shadow: 0 4px 14px rgba(37, 99, 235, 0.25);
+      text-decoration: none;
+    }
+
+    .btn-nav-cta:hover {
+      background: var(--graphite);
+      transform: translateY(-2px);
+    }
+
+    .nav-toggle {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      color: var(--graphite);
+    }
+
+    .nav-toggle {
+      display: none;
+      color: var(--cobalt);
+      background: transparent;
+      border: none;
+      cursor: pointer;
+    }
+
+    .nav-menu .has-dropdown {
+      position: relative;
+    }
+
+    .nav-menu .dropdown {
+      position: absolute;
+      top: 100%;
+      left: 0;
+      min-width: 190px;
+      background: #fff;
+      border: 1px solid rgba(0, 0, 0, 0.08);
+      border-radius: 12px;
+      box-shadow: 0 16px 32px rgba(0, 0, 0, 0.12);
+      padding: 8px 0;
+      list-style: none;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(8px);
+      transition: all 0.2s ease;
+      z-index: 1100;
+    }
+
+    .nav-menu .has-dropdown:hover .dropdown {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    .nav-menu .dropdown li a {
+      display: block;
+      padding: 10px 18px;
+      font-size: 0.88rem;
+      color: var(--ink);
+    }
+
+    .nav-menu .dropdown li a:hover {
+      background: var(--mist);
+      color: var(--cobalt);
+    }
+
+    /* ── Services Hero Section ────────────────────────────── */
+    .services-hero-wrap {
+      background: var(--graphite);
+      position: relative;
+      overflow: hidden;
+      padding: 80px 0 90px;
+      color: #fff;
+    }
+
+    .services-hero-bg {
+      position: absolute;
+      inset: 0;
+      opacity: 0.22;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .services-hero-bg video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .services-hero-glow {
+      position: absolute;
+      top: -20%;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 800px;
+      height: 600px;
+      background: radial-gradient(circle, rgba(37, 99, 235, 0.35) 0%, rgba(6, 182, 212, 0.15) 45%, transparent 70%);
+      border-radius: 50%;
+      pointer-events: none;
+      filter: blur(50px);
+    }
+
+    .services-hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 840px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 18px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      backdrop-filter: blur(10px);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--lime);
+      margin-bottom: 24px;
+    }
+
+    .badge-pulse {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--lime);
+      box-shadow: 0 0 0 4px rgba(6, 182, 212, 0.3);
+      animation: pulseGlow 2s infinite;
+    }
+
+    @keyframes pulseGlow {
+      0% {
+        box-shadow: 0 0 0 0 rgba(6, 182, 212, 0.5);
+      }
+
+      70% {
+        box-shadow: 0 0 0 8px rgba(6, 182, 212, 0);
+      }
+
+      100% {
+        box-shadow: 0 0 0 0 rgba(6, 182, 212, 0);
+      }
+    }
+
+    .services-hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(34px, 4.8vw, 60px);
+      font-weight: 700;
+      line-height: 1.06;
+      letter-spacing: -0.05em;
+      margin-bottom: 20px;
+    }
+
+    .services-hero-title span {
+      background: linear-gradient(135deg, #60A5FA 0%, #22D3EE 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .services-hero-sub {
+      font-size: clamp(16px, 1.8vw, 19px);
+      color: rgba(255, 255, 255, 0.76);
+      line-height: 1.65;
+      margin: 0 auto 36px;
+      max-width: 680px;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 40px;
+    }
+
+    .hero-stats-row {
+      display: inline-flex;
+      align-items: center;
+      gap: clamp(16px, 3vw, 40px);
+      padding: 14px 28px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(12px);
+    }
+
+    .hero-stat-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.85);
+    }
+
+    .hero-stat-item strong {
+      color: #fff;
+      font-family: var(--font-display);
+      font-size: 15px;
+    }
+
+    /* ── Platform Marquee ────────────────────────────────── */
+    .marquee-scroller-wrap {
+      background: #090F1C;
+      border-top: 1px solid rgba(255, 255, 255, 0.07);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+      padding: 18px 0;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .marquee-label-tag {
+      text-align: center;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.4);
+      margin-bottom: 12px;
+    }
+
+    .marquee-track {
+      display: flex;
+      gap: 24px;
+      width: max-content;
+      animation: marqueeScroll 28s linear infinite;
+    }
+
+    .marquee-track:hover {
+      animation-play-state: paused;
+    }
+
+    @keyframes marqueeScroll {
+      0% {
+        transform: translateX(0);
+      }
+
+      100% {
+        transform: translateX(-50%);
+      }
+    }
+
+    .marquee-card {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 18px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 999px;
+      white-space: nowrap;
+      font-size: 13px;
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.8);
+      transition: all 0.2s ease;
+    }
+
+    .marquee-card:hover {
+      background: rgba(255, 255, 255, 0.09);
+      border-color: rgba(255, 255, 255, 0.2);
+      color: #fff;
+    }
+
+    .marquee-card img {
+      width: 18px;
+      height: 18px;
+      object-fit: contain;
+    }
+
+    /* ── Category Filter Bar ─────────────────────────────── */
+    .filter-section {
+      padding: 40px 0 20px;
+      position: sticky;
+      top: 76px;
+      z-index: 900;
+      background: rgba(248, 250, 252, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .filter-tabs {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      overflow-x: auto;
+      padding-bottom: 8px;
+      scrollbar-width: none;
+    }
+
+    .filter-tabs::-webkit-scrollbar {
+      display: none;
+    }
+
+    .filter-btn {
+      padding: 10px 20px;
+      border-radius: 999px;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      color: var(--ink-secondary);
+      font-family: var(--font-display);
+      font-size: 13.5px;
+      font-weight: 600;
+      white-space: nowrap;
+      transition: all 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--cobalt);
+      color: var(--cobalt);
+    }
+
+    .filter-btn.active {
+      background: var(--cobalt);
+      border-color: var(--cobalt);
+      color: #FFFFFF;
+      box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
+    }
+
+    /* ── Modern Services Grid ────────────────────────────── */
+    .services-main-sec {
+      padding: 60px 0 100px;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+      gap: 28px;
+    }
+
+    .service-bento-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 36px 32px;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.28s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.28s ease, border-color 0.28s ease;
+    }
+
+    .service-bento-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--cobalt), var(--lime));
+      opacity: 0;
+      transition: opacity 0.25s ease;
+    }
+
+    .service-bento-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 40px rgba(11, 18, 32, 0.07);
+      border-color: rgba(37, 99, 235, 0.3);
+    }
+
+    .service-bento-card:hover::before {
+      opacity: 1;
+    }
+
+    .card-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      margin-bottom: 24px;
+    }
+
+    .service-icon-wrap {
+      width: 58px;
+      height: 58px;
+      border-radius: var(--radius-md);
+      background: var(--mist);
+      border: 1px solid var(--border);
+      display: grid;
+      place-items: center;
+      font-size: 24px;
+      color: var(--cobalt);
+      transition: transform 0.25s ease, background 0.25s ease;
+    }
+
+    .service-bento-card:hover .service-icon-wrap {
+      transform: scale(1.08);
+      background: #EFF6FF;
+      border-color: rgba(37, 99, 235, 0.2);
+    }
+
+    .card-category-tag {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--mist);
+      color: var(--muted);
+    }
+
+    .service-bento-card h3 {
+      font-family: var(--font-display);
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      color: var(--ink);
+      margin-bottom: 12px;
+      line-height: 1.25;
+    }
+
+    .service-bento-card p {
+      font-size: 14.5px;
+      color: var(--muted);
+      line-height: 1.6;
+      margin-bottom: 24px;
+    }
+
+    .service-features-list {
+      list-style: none;
+      margin-bottom: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .service-features-list li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 13.5px;
+      font-weight: 500;
+      color: var(--ink-secondary);
+    }
+
+    .service-features-list li svg {
+      color: var(--cobalt);
+      flex-shrink: 0;
+    }
+
+    .service-tags-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 28px;
+    }
+
+    .service-tag {
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: var(--mist);
+      color: var(--cobalt-deep);
+    }
+
+    .card-action-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+    }
+
+    .card-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-family: var(--font-display);
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--cobalt);
+      transition: gap 0.2s ease, color 0.2s ease;
+    }
+
+    .card-link:hover {
+      gap: 10px;
+      color: var(--graphite);
+    }
+
+    .card-num {
+      font-family: var(--font-display);
+      font-size: 14px;
+      font-weight: 700;
+      color: #CBD5E1;
+    }
+
+    /* ── Metrics Banner (Dark Contrast) ──────────────────── */
+    .metrics-banner {
+      background: var(--graphite);
+      color: #FFFFFF;
+      padding: 70px 0;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 32px;
+      text-align: center;
+    }
+
+    .metric-item {
+      padding: 16px 12px;
+      border-right: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .metric-item:last-child {
+      border-right: none;
+    }
+
+    .metric-num {
+      font-family: var(--font-display);
+      font-size: clamp(36px, 4.5vw, 56px);
+      font-weight: 700;
+      letter-spacing: -0.04em;
+      color: #FFFFFF;
+      margin-bottom: 6px;
+    }
+
+    .metric-lbl {
+      font-size: 13.5px;
+      color: rgba(255, 255, 255, 0.65);
+      font-weight: 500;
+    }
+
+    /* ── 4-Step Interactive Process Machine ───────────────── */
+    .process-sec {
+      padding: 100px 0;
+      background: var(--canvas);
+    }
+
+    .process-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .process-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .process-btn {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      padding: 20px 24px;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      text-align: left;
+      transition: all 0.25s ease;
+    }
+
+    .process-btn:hover {
+      border-color: var(--cobalt);
+      transform: translateX(4px);
+    }
+
+    .process-btn.active {
+      background: var(--graphite);
+      color: #FFFFFF;
+      border-color: var(--graphite);
+      box-shadow: 0 12px 28px rgba(11, 18, 32, 0.15);
+    }
+
+    .process-btn .step-idx {
+      font-family: var(--font-display);
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--cobalt);
+    }
+
+    .process-btn.active .step-idx {
+      color: var(--lime);
+    }
+
+    .process-btn div strong {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 2px;
+    }
+
+    .process-btn div small {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .process-btn.active div small {
+      color: rgba(255, 255, 255, 0.65);
+    }
+
+    .process-btn svg {
+      margin-left: auto;
+      color: var(--muted);
+      transition: transform 0.2s ease;
+    }
+
+    .process-btn.active svg {
+      color: var(--lime);
+      transform: translateX(4px);
+    }
+
+    .process-display {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-xl);
+      padding: clamp(32px, 4vw, 56px);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.04);
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .process-display .tag {
+      align-self: flex-start;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: #EFF6FF;
+      color: var(--cobalt);
+    }
+
+    .process-display h3 {
+      font-family: var(--font-display);
+      font-size: clamp(24px, 2.8vw, 36px);
+      font-weight: 700;
+      letter-spacing: -0.04em;
+      color: var(--ink);
+    }
+
+    .process-display p {
+      font-size: 16px;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+
+    /* ── FAQ Section ─────────────────────────────────────── */
+    .faq-sec {
+      padding: 90px 0;
+      background: #FFFFFF;
+      border-top: 1px solid var(--border);
+    }
+
+    .faq-list {
+      max-width: 820px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .faq-item {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+      background: var(--canvas);
+    }
+
+    .faq-item.open {
+      border-color: var(--cobalt);
+      box-shadow: 0 8px 20px rgba(37, 99, 235, 0.08);
+      background: #FFFFFF;
+    }
+
+    .faq-toggle {
+      width: 100%;
+      text-align: left;
+      padding: 22px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      font-family: var(--font-display);
+      font-size: 16.5px;
+      font-weight: 700;
+      color: var(--ink);
+      background: none;
+      border: none;
+      cursor: pointer;
+    }
+
+    .faq-toggle svg {
+      flex-shrink: 0;
+      color: var(--cobalt);
+      transition: transform 0.25s ease;
+    }
+
+    .faq-item.open .faq-toggle svg {
+      transform: rotate(180deg);
+    }
+
+    .faq-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.35s ease, padding 0.35s ease;
+      padding: 0 24px;
+    }
+
+    .faq-item.open .faq-content {
+      max-height: 250px;
+      padding: 0 24px 22px;
+    }
+
+    .faq-content p {
+      font-size: 15px;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+
+    /* ── Signal-Style Interactive Contact & Office Section ── */
+    .signal-stage-wrap {
+      background: var(--graphite);
+      color: #FFFFFF;
+      padding: 90px 0 100px;
+      position: relative;
+    }
+
+    .signal-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      gap: 48px;
+      align-items: stretch;
+    }
+
+    .signal-info-card {
+      background: var(--graphite-card);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: var(--radius-xl);
+      padding: clamp(32px, 4vw, 50px);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .signal-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 16px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--lime);
+      margin-bottom: 20px;
+    }
+
+    .signal-info-card h3 {
+      font-family: var(--font-display);
+      font-size: clamp(26px, 3.2vw, 40px);
+      font-weight: 700;
+      letter-spacing: -0.04em;
+      line-height: 1.15;
+      margin-bottom: 16px;
+    }
+
+    .signal-info-card p {
+      font-size: 15.5px;
+      color: rgba(255, 255, 255, 0.7);
+      line-height: 1.65;
+      margin-bottom: 32px;
+    }
+
+    .contact-chips-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-bottom: 36px;
+    }
+
+    .contact-chip-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 18px;
+      border-radius: var(--radius-sm);
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      font-size: 14px;
+      color: #FFFFFF;
+      transition: all 0.2s ease;
+    }
+
+    .contact-chip-item:hover {
+      background: rgba(255, 255, 255, 0.08);
+      border-color: var(--lime);
+      color: var(--lime);
+    }
+
+    .contact-chip-item svg {
+      color: var(--lime);
+      flex-shrink: 0;
+    }
+
+    .signal-map-embed {
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      height: 200px;
+    }
+
+    .signal-map-embed iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    /* Contact Form Box */
+    .signal-form-box {
+      background: #FFFFFF;
+      color: var(--ink);
+      border-radius: var(--radius-xl);
+      padding: clamp(32px, 4vw, 48px);
+      box-shadow: 0 24px 48px rgba(0, 0, 0, 0.25);
+    }
+
+    .signal-form-box h3 {
+      font-family: var(--font-display);
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      margin-bottom: 8px;
+    }
+
+    .signal-form-box p {
+      font-size: 14.5px;
+      color: var(--muted);
+      margin-bottom: 24px;
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 13px 18px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: #F8FAFC;
+      font-family: var(--font-body);
+      font-size: 14.5px;
+      color: var(--ink);
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      background: #FFFFFF;
+      border-color: var(--cobalt);
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+    }
+
+    .btn-submit-form {
+      width: 100%;
+      padding: 15px 24px;
+      border-radius: 999px;
+      background: var(--cobalt);
+      color: #FFFFFF;
+      font-family: var(--font-display);
+      font-size: 15px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      box-shadow: 0 4px 16px rgba(37, 99, 235, 0.25);
+      transition: all 0.2s ease;
+    }
+
+    .btn-submit-form:hover {
+      background: var(--graphite);
+      transform: translateY(-2px);
+    }
+
+    .form-divider {
+      display: flex;
+      align-items: center;
+      margin: 18px 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .form-divider::before,
+    .form-divider::after {
+      content: '';
+      flex: 1;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .form-divider span {
+      padding: 0 12px;
+    }
+
+    .btn-wa-direct {
+      width: 100%;
+      padding: 13px 20px;
+      border-radius: 999px;
+      background: #25D366;
+      color: #FFFFFF;
+      font-family: var(--font-display);
+      font-size: 14.5px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      transition: all 0.2s ease;
+    }
+
+    .btn-wa-direct:hover {
+      background: #1eb956;
+      transform: translateY(-2px);
+    }
+
+    /* ── Footer (Multi-Column Modern System) ─────────────── */
+    footer {
+      background: #090F1C;
+      color: rgba(255, 255, 255, 0.6);
+      padding: 80px 0 32px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      font-size: 14px;
+    }
+
+    .footer-top {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: clamp(28px, 4vw, 48px);
+      padding-bottom: 56px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .footer-brand p {
+      margin-top: 14px;
+      font-size: 14px;
+      line-height: 1.6;
+      max-width: 320px;
+    }
+
+    .footer-col h5 {
+      font-family: var(--font-display);
+      font-size: 14px;
+      font-weight: 700;
+      color: #FFFFFF;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+
+    .footer-col ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+    }
+
+    .footer-col a {
+      color: rgba(255, 255, 255, 0.65);
+      transition: color 0.18s ease;
+    }
+
+    .footer-col a:hover {
+      color: #FFFFFF;
+    }
+
+    .footer-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      padding-top: 32px;
+      flex-wrap: wrap;
+      font-size: 13px;
+    }
+
+    .footer-locations {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .footer-locations a {
+      color: rgba(255, 255, 255, 0.5);
+      transition: color 0.2s ease;
+    }
+
+    .footer-locations a:hover {
+      color: var(--lime);
+    }
+
+    /* ── Responsive Adaptations ──────────────────────────── */
+    @media (max-width: 1024px) {
+      .footer-top {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .sec-head-split {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+      }
+
+      .metrics-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .metric-item:nth-child(2) {
+        border-right: none;
+      }
+
+      .signal-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .process-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .top-strip {
+        display: none;
+      }
+
+      .nav-menu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: #FFFFFF;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px 24px 28px;
+        gap: 14px;
+        border-bottom: 1px solid var(--border);
+        box-shadow: 0 16px 36px rgba(0, 0, 0, 0.12);
+        z-index: 1200;
+      }
+
+      .nav-menu.open {
+        display: flex;
+        animation: mobMenuFade 0.22s ease-out forwards;
+      }
+
+      .nav-menu a {
+        font-size: 15px;
+        font-weight: 600;
+        padding: 8px 0;
+        width: 100%;
+        border-bottom: 1px solid #F1F5F9;
+        color: #111827;
+      }
+
+      .nav-menu .has-dropdown {
+        width: 100%;
+        position: static;
+      }
+
+      .nav-menu .dropdown {
+        position: static;
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+        box-shadow: none;
+        border: none;
+        padding: 6px 0 6px 14px;
+        background: transparent;
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+      }
+
+      .nav-menu .dropdown li a {
+        padding: 6px 0;
+        font-size: 14px;
+        border-bottom: none;
+        color: var(--muted);
+      }
+
+      .nav-menu .btn-nav-cta {
+        width: 100%;
+        text-align: center;
+        margin-top: 8px;
+        padding: 12px 20px;
+        justify-content: center;
+      }
+
+      .nav-toggle {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 44px;
+        height: 44px;
+        border-radius: 8px;
+        border: 1px solid var(--border);
+        background: #fff;
+        cursor: pointer;
+        color: var(--cobalt);
+      }
+
+      .services-hero-wrap {
+        padding: 80px 0 60px;
+      }
+
+      .services-hero-title {
+        font-size: clamp(26px, 6.4vw, 42px);
+      }
+
+      .hero-cta-row {
+        flex-direction: column;
+        width: 100%;
+      }
+
+      .hero-cta-row .btn-primary,
+      .hero-cta-row .btn-secondary {
+        width: 100%;
+        text-align: center;
+        justify-content: center;
+      }
+
+      .services-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-top {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+        gap: 14px;
+      }
+
+      .footer-locations {
+        justify-content: center;
+      }
+
+      .hero-stats-row {
+        flex-direction: column;
+        border-radius: var(--radius-md);
+        width: 100%;
+        gap: 12px;
+      }
+
+      .metric-item {
+        border-right: none;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      }
+    }
+
+    @keyframes mobMenuFade {
+      from {
+        opacity: 0;
+        transform: translateY(-8px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+<link href="/seo-content.css" rel="stylesheet"/>
+
+<link href="/service-nav.css" rel="stylesheet"/>
+<script defer="" src="/service-nav.js"></script>
+<link href="/service-detail.css" rel="stylesheet"/><script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://globe-spark.vercel.app/email-marketing-automation.html#webpage",
+      "url": "https://globe-spark.vercel.app/email-marketing-automation.html",
+      "name": "Email Marketing & Automation | Globe Spark",
+      "description": "Plan permission-based email campaigns and lifecycle automations, with clear scope, setup checks and measurement from Globe Spark.",
+      "inLanguage": "en",
+      "breadcrumb": {
+        "@id": "https://globe-spark.vercel.app/email-marketing-automation.html#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://globe-spark.vercel.app/email-marketing-automation.html#service"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://globe-spark.vercel.app/email-marketing-automation.html#service",
+      "name": "Email Marketing & Lifecycle Automation",
+      "serviceType": "Email Marketing & Lifecycle Automation",
+      "description": "Plan permission-based email campaigns and lifecycle automations, with clear scope, setup checks and measurement from Globe Spark.",
+      "provider": {
+        "@type": "Organization",
+        "name": "Globe Spark",
+        "url": "https://globe-spark.vercel.app/",
+        "logo": "https://globe-spark.vercel.app/assets/globe-logo.png"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "India"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://globe-spark.vercel.app/email-marketing-automation.html#webpage"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://globe-spark.vercel.app/email-marketing-automation.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://globe-spark.vercel.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://globe-spark.vercel.app/services.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Email Marketing & Lifecycle Automation",
+          "item": "https://globe-spark.vercel.app/email-marketing-automation.html"
+        }
+      ]
+    }
+  ]
+}</script></head>
+<body>
+<div class="top-strip">
+<div class="container top-strip-inner">
+<div class="top-contact">
+<a href="tel:+918219797895">
+<svg fill="none" height="14" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="14">
+<path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+</svg>
+          +91 82197 97895
+        </a>
+<a href="mailto:globeespark@gmail.com">
+<svg fill="none" height="14" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="14">
+<path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+<polyline points="22,6 12,13 2,6"></polyline>
+</svg>
+          globeespark@gmail.com
+        </a>
+<span>
+<svg fill="none" height="14" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="14">
+<path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+<circle cx="12" cy="10" r="3"></circle>
+</svg>
+          Lagru, Kangra, Himachal Pradesh
+        </span>
+</div>
+<div class="social-icons">
+<a aria-label="WhatsApp" href="https://wa.me/918219797895">
+<svg fill="currentColor" height="14" viewbox="0 0 24 24" width="14">
+<path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2z"></path>
+</svg>
+</a>
+</div>
+</div>
+</div>
+<header class="main-nav">
+<div class="container nav-inner">
+<a class="nav-brand" href="/">
+<img alt="Globe Spark logo" decoding="async" height="45" src="https://i.ibb.co/1GKxQwGr/Globe-Spark-Circular-Tech-Badge.png" width="45"/>
+<span>Globe Spark</span>
+</a>
+<nav aria-label="Primary" class="nav-menu" id="primary-navigation">
+<a href="/">Home</a>
+<div class="has-dropdown services-dropdown"><a aria-haspopup="true" class="active" href="/services.html">Services</a><ul aria-label="Services" class="dropdown"><li><a href="/services.html">All Services</a></li><li><a href="/seo-services.html">Search Engine Optimization (SEO)</a></li><li><a href="/technical-seo-audits.html">Deep-Dive Technical SEO Audits</a></li><li><a href="/content-marketing.html">Content Marketing</a></li><li><a href="/link-outreach-digital-pr.html">Link Outreach &amp; Digital PR</a></li><li><a href="/social-media-strategy.html">Social Media &amp; Distribution Strategy</a></li><li><a href="/local-seo-google-business-profile.html">Local SEO &amp; Google Business Profile</a></li><li><a href="/ppc-google-meta-ads.html">PPC, Google Ads &amp; Meta Media Buying</a></li><li><a href="/website-design-builds.html">Website Design &amp; Builds</a></li><li><a href="/email-marketing-automation.html">Email Marketing &amp; Lifecycle Automation</a></li><li><a href="/conversion-rate-optimization.html">Conversion Rate Optimization (CRO)</a></li><li><a href="/online-reputation-management.html">Online Reputation &amp; Review Management</a></li><li><a href="/analytics-ga4-reporting.html">Analytics, GA4 &amp; Reporting</a></li></ul></div>
+<a href="why.html">Why Us</a>
+<a href="process.html">Process</a>
+<a href="team.html">Team</a>
+<a href="blog.html">Blog</a>
+<a href="contact.html">Contact</a>
+<div class="has-dropdown">
+<a href="locations.html">Locations</a>
+<ul class="dropdown">
+<li><a href="locations.html">All Locations</a></li>
+<li><a href="dharamshala.html">Dharamshala</a></li>
+<li><a href="shimla.html">Shimla</a></li>
+<li><a href="solan.html">Solan</a></li>
+<li><a href="hamirpur.html">Hamirpur</a></li>
+</ul>
+</div>
+<a class="btn-nav-cta" href="contact.html">Get Free Audit →</a>
+</nav>
+<button aria-label="Menu" class="nav-toggle" onclick="toggleMobNav()">
+<svg fill="none" height="26" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="26">
+<line x1="3" x2="21" y1="12" y2="12"></line>
+<line x1="3" x2="21" y1="6" y2="6"></line>
+<line x1="3" x2="21" y1="18" y2="18"></line>
+</svg>
+</button>
+</div>
+</header>
+<main class="service-detail-main">
+  <section class="service-detail-hero">
+    <div class="container service-detail-hero-inner">
+      <nav class="service-detail-breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/services.html">Services</a></li><li><span aria-current="page">Email Marketing &amp; Lifecycle Automation</span></li></ol></nav>
+      <div class="service-detail-heading">
+        <span class="service-detail-eyebrow"><span aria-hidden="true"></span> Globe Spark service · Kangra, Himachal Pradesh</span>
+        <h1>Email marketing and lifecycle automation</h1>
+        <p class="service-detail-lead">Globe Spark plans permission-based email campaigns and lifecycle automations for businesses that want to communicate with subscribers and customers at useful moments. Work can include audience and consent review, message planning, flow setup, launch checks, and delivery and response measurement. The project scope, responsibilities, access, and fees are agreed before work begins.</p>
+        <div class="service-detail-actions">
+          <a class="service-cta-primary" href="/contact.html">Discuss your project <span aria-hidden="true">→</span></a>
+          <a class="service-cta-secondary" href="/services.html">Explore all services</a>
+        </div>
+      </div>
+      <div class="service-detail-location">Serving businesses in India · Project scope is agreed before work begins.</div>
+    </div>
+  </section>
+  <section class="service-detail-body">
+    <div class="container service-detail-layout">
+      <article class="service-article">
+
+
+<p>Globe Spark is based in Lagru, Kangra, Himachal Pradesh, and serves businesses in India, including startups, local businesses, and e-commerce brands.</p>
+<h2>What email marketing and lifecycle automation include</h2>
+<p>Email marketing is planned communication with people who have chosen to receive relevant messages. A campaign is usually sent to a defined audience at a planned time. Lifecycle automation uses agreed events and conditions to send, delay, branch, or stop messages. A new subscriber might receive a welcome email, followed by a useful next step after a delay. More complex flows may depend on whether someone clicks, books, or buys, if the platform receives that data reliably.</p>
+<p>Automation is not permission to message every address in a database. Globe Spark reviews how contacts joined, what they were told, and what records support that permission. Google advises senders to mail people who want the messages and make it easy to unsubscribe. Requirements vary with sending volume; Gmail bulk senders have additional authentication and one-click unsubscribe requirements. Review Google's <a href="https://support.google.com/mail/answer/81126?hl=en" rel="noopener noreferrer" target="_blank">Email sender guidelines</a> before launch. Applicable privacy and marketing rules depend on the business, audience, and message, so they need project-specific confirmation rather than assumptions based on platform settings.</p>
+<p>A flow needs a defined entry trigger, steps, and an exit or suppression rule. Platform documentation describes these as triggers, rules, actions, and exit conditions; <a href="https://mailchimp.com/help/about-customer-journeys/" rel="noopener noreferrer" target="_blank">Mailchimp's automation guide</a> is one platform example. Features vary by provider and account plan.</p>
+<h2>Who this service helps</h2>
+<p>This service fits businesses with an existing or planned opt-in audience and a clear reason to stay in touch. A startup might welcome subscribers and explain its offer. A local business might send relevant updates or appointment communications. An e-commerce brand may plan post-purchase guidance or an abandoned-checkout flow. Each use case needs suitable permissions, reliable data, and a platform that supports the required logic.</p>
+<p>It can also help teams with irregular campaigns, unclear segments, or automated messages that no longer match the customer experience. A small, maintainable flow is often a better starting point than a complex programme no one can update.</p>
+<p>Email is a poor fit when contacts were bought, collected for another purpose, or lack a defensible permission record. It is also premature if the business cannot honour unsubscribes, supply accurate information, or respond to customer replies. If the main issue is the website journey, consider a separate <a href="/conversion-rate-optimization.html">conversion rate optimisation review</a>.</p>
+<h2>Scope and deliverables</h2>
+<p>The project begins with an agreed written scope. Depending on the need, deliverables may include:</p>
+<ul>
+<li><strong>Audience and permission review:</strong> inspect list sources, signup wording, available records, segments, suppressions, and data fields. This is not a legal opinion; the client approves the audience and intended use.</li>
+<li><strong>Campaign and lifecycle plan:</strong> define the goal, audience, trigger or schedule, message sequence, timing, exclusions, and conditions for pausing or exiting. Possible priorities include a welcome series, onboarding, or post-purchase communication.</li>
+<li><strong>Copy and structure:</strong> plan subject lines, preview text, message content, calls to action, and destination links. The client confirms brand voice and approves product details, prices, and claims.</li>
+<li><strong>Platform and tracking setup:</strong> where access and capability allow, configure segments, flow logic, sender settings, campaign links, and reporting fields. DNS changes, integrations, migration, custom development, and platform fees are included only if stated in the scope.</li>
+<li><strong>Quality checks and handover:</strong> test recipient logic, exclusions, timing, links, unsubscribe behaviour, and common screen sizes. Handover can include a flow map, naming approach, and ownership notes.</li>
+</ul>
+<p>The service focuses on email planning and lifecycle communication. It does not automatically include website development, CRM replacement, custom data infrastructure, paid-media management, or ongoing campaign production. Related work can be scoped separately, such as <a href="/analytics-ga4-reporting.html">analytics and GA4 reporting</a>. The client owns subscriber data and platform decisions; access and implementation responsibilities are agreed in advance.</p>
+<h2>How the work proceeds</h2>
+<ol>
+<li><strong>Set the purpose and boundary.</strong> Agree the business question, intended audience, included messages, approvals, and account owner.</li>
+<li><strong>Review the audience.</strong> Check list sources, signup wording, available permission evidence, suppressions, and data quality. Decide which contacts are suitable for each message. Unclear records are held out until the client resolves them.</li>
+<li><strong>Map the flow.</strong> Define its entry event, filters, delays, messages, branches, exit rules, and what happens when required data is missing. Keep the first version simple enough to test and maintain.</li>
+<li><strong>Prepare and configure.</strong> Draft or refine approved copy and links, then set up the chosen platform. Confirm sender authentication with the platform and the client's domain administrator. Any DNS, migration, or integration work needs named owners and approval.</li>
+<li><strong>Test and activate.</strong> Use test contacts to check who enters, what they receive, timing, links, unsubscribe handling, and exclusions. Activate only after the client approves the audience, content, and live behaviour.</li>
+<li><strong>Review results.</strong> Compare agreed measures with a baseline or first send. Correct tracking or audience issues before changing the creative. Record changes and compare the next suitable send or period.</li>
+</ol>
+<h2>What the client should prepare</h2>
+<p>Prepare the email platform and account owner, signup forms and wording, list sources, subscription records, suppression data, and recent campaign results. For a lifecycle flow, explain the relevant events, such as a completed order or booking, and how they reach the email platform.</p>
+<p>Also provide brand guidance, approved service or product facts, destination pages, customer-support details, and an approver for claims and final sends. Identify administrators for connected systems. Use an agreed secure access method and share only the data fields needed for the work; do not send passwords or unnecessary personal data in ordinary email.</p>
+<h2>Measurement and realistic expectations</h2>
+<p>Measures should match the email's purpose. Delivery and bounce data can reveal sending or list problems. Unsubscribe and spam complaint trends help assess audience fit and frequency. Clicks and landing-page sessions show response to links; enquiries, bookings, or orders can show business actions when analytics connects the journey reliably. Opens are affected by mail-client privacy and image loading, so they are directional rather than a dependable count of readers.</p>
+<p>For traffic attribution, Globe Spark can set a consistent campaign-link convention. Google recommends <code>utm_source</code>, <code>utm_medium</code>, and <code>utm_campaign</code> values; its <a href="https://support.google.com/analytics/answer/10917952?hl=en" rel="noopener noreferrer" target="_blank">campaign URL guidance</a> explains how to use them in Analytics. Reporting still depends on correct implementation, consent choices, and the site's analytics setup. Email clicks and website conversions may differ because of privacy controls, cross-device behaviour, blocked tracking, or offline follow-up.</p>
+<p>There is no universal rate or revenue target that guarantees success across businesses. Results depend on permission quality, audience size, offer, timing, content, deliverability, seasonality, and the website experience. The work can establish a baseline, identify avoidable issues, and test changes; it cannot promise inbox placement, sales, or a particular uplift. Any continuing review cadence is agreed before work begins.</p>
+<h2>Frequently asked questions</h2>
+<h3>Do you send to a purchased list?</h3>
+<p>No. A purchased list does not by itself show that people agreed to receive your messages. We review list sources and permission evidence with you. Contacts that cannot be supported are excluded from campaign use.</p>
+<h3>Which email platform do you use?</h3>
+<p>The project can use the client's existing account or a platform selected for its needs, integrations, and available features. The scope confirms the platform and setup included. Subscriptions, add-ons, and vendor support remain subject to the provider's terms and plan limits.</p>
+<h3>Can you build a welcome or abandoned-checkout sequence?</h3>
+<p>Yes, if the required trigger data is available and the platform supports it. We agree entry rules, exclusions, timing, copy, and exit behaviour first. The client confirms permission and applicable requirements for the intended message.</p>
+<h3>Do you guarantee deliverability or revenue?</h3>
+<p>No. Authentication, relevant opt-in audiences, and clear unsubscribe handling can reduce avoidable problems, but inbox providers control filtering and placement. Revenue also depends on the offer, stock, pricing, website, and customer demand.</p>
+<h3>How soon can an automation go live?</h3>
+<p>Timing depends on access, permission records, approvals, integrations, and any domain or tracking work.</p>
+<section aria-labelledby="service-sources-title" class="service-sources"><h2 id="service-sources-title">Sources and platform guidance</h2>
+<ul>
+<li><a href="https://support.google.com/mail/answer/81126?hl=en" rel="noopener noreferrer" target="_blank">Google: Email sender guidelines</a> — sender authentication, subscription practices, and unsubscribe expectations for mail to personal Gmail accounts.</li>
+<li><a href="https://mailchimp.com/help/about-customer-journeys/" rel="noopener noreferrer" target="_blank">Mailchimp: About marketing automation flows</a> — platform example of triggers, rules, actions, exit conditions, and plan-dependent features.</li>
+<li><a href="https://support.google.com/analytics/answer/10917952?hl=en" rel="noopener noreferrer" target="_blank">Google Analytics: URL builders and campaign data</a> — UTM parameters, naming consistency, and campaign reporting.</li>
+</ul></section>
+      </article>
+      <aside class="service-detail-sidebar" aria-label="Project information and related services">
+        <section class="service-sidebar-card">
+          <span class="service-sidebar-kicker">A clear starting point</span>
+          <h2>Agree the scope before work begins</h2>
+          <p>Set the project goal, deliverables, access, approvals and review measures with Globe Spark before implementation starts.</p>
+          <ol>
+            <li>Clarify the business need.</li>
+            <li>Confirm responsibilities and inputs.</li>
+            <li>Choose a practical review point.</li>
+          </ol>
+          <a class="service-sidebar-cta" href="/contact.html">Start a conversation <span aria-hidden="true">→</span></a>
+        </section>
+        <section class="service-related-card">
+          <h2>Related services</h2>
+          <ul><li><a href="/analytics-ga4-reporting.html">Analytics, GA4 &amp; Reporting</a></li><li><a href="/conversion-rate-optimization.html">Conversion Rate Optimization (CRO)</a></li><li><a href="/content-marketing.html">Content Marketing</a></li></ul>
+          <a class="service-related-all" href="/services.html">View the full service list</a>
+        </section>
+      </aside>
+    </div>
+  </section>
+</main>
+<footer>
+<div class="container footer-top">
+<div class="footer-brand">
+<a class="nav-brand" href="/">
+<img alt="Globe Spark logo" decoding="async" height="45" src="https://i.ibb.co/1GKxQwGr/Globe-Spark-Circular-Tech-Badge.png" width="45"/>
+<span style="color:#fff;">Globe Spark</span>
+</a>
+<p>SEO and digital marketing services based in Kangra,
+          Himachal Pradesh. Project scope is agreed before work begins.</p>
+</div>
+<div class="footer-col">
+<h5>Core Services</h5>
+<ul>
+<li><a href="/seo-services.html">Search Engine Optimization</a></li>
+<li><a href="/local-seo-google-business-profile.html">Local SEO &amp; Google Maps</a></li>
+<li><a href="/ppc-google-meta-ads.html">Google &amp; Meta Performance Ads</a></li>
+<li><a href="/website-design-builds.html">Conversion Web Design</a></li>
+<li><a href="/content-marketing.html">Content Marketing &amp; PR</a></li>
+</ul>
+</div>
+<div class="footer-col">
+<h5>Company</h5>
+<ul>
+<li><a href="/">Home</a></li>
+<li><a href="services.html">All Services</a></li>
+<li><a href="why.html">Why Us</a></li>
+<li><a href="process.html">Our Process</a></li>
+<li><a href="team.html">Our Team</a></li>
+<li><a href="blog.html">Blog</a></li>
+<li><a href="contact.html">Contact Us</a></li>
+</ul>
+</div>
+<div class="footer-col">
+<h5>Locations</h5>
+<ul>
+<li><a href="locations.html">All Locations</a></li>
+<li><a href="dharamshala.html">Dharamshala</a></li>
+<li><a href="shimla.html">Shimla</a></li>
+<li><a href="solan.html">Solan</a></li>
+<li><a href="hamirpur.html">Hamirpur</a></li>
+</ul>
+</div>
+</div>
+<div class="container footer-bottom">
+<span>© 2026 Globe Spark Digital Agency. All rights reserved.</span>
+<div class="footer-locations">
+<a href="/locations.html">Kangra base</a>
+<a href="dharamshala.html">Dharamshala</a>
+<a href="shimla.html">Shimla</a>
+<a href="solan.html">Solan</a>
+<a href="hamirpur.html">Hamirpur</a>
+<a href="locations.html">Himachal service areas</a>
+</div>
+</div>
+</footer>
+<script>function toggleMobNav(){const menu=document.querySelector('.nav-menu');const button=document.querySelector('.nav-toggle');if(!menu)return;menu.classList.toggle('open');if(button)button.setAttribute('aria-expanded',String(menu.classList.contains('open')));}</script>
+</body>
+</html>

@@ -1,0 +1,1859 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PPC, Google Ads &amp; Meta Ads | Globe Spark</title>
+<meta content="Plan and manage Google Ads and Meta campaigns with agreed budgets, clear conversion tracking, practical optimisation and transparent reporting." name="description"/>
+<meta content="index, follow" name="robots"/>
+<meta content="Globe Spark" name="author"/>
+<link href="https://globe-spark.vercel.app/ppc-google-meta-ads.html" rel="canonical"/>
+<link href="assets/globe-logo.png" rel="icon" type="image/png"/>
+<link href="assets/globe-logo.png" rel="apple-touch-icon"/>
+<link href="site.webmanifest" rel="manifest"/>
+<link href="https://globe-spark.vercel.app/llms.txt" rel="alternate" title="LLM Context" type="text/plain"/>
+<link href="https://globe-spark.vercel.app/sitemap.xml" rel="sitemap" title="Sitemap" type="application/xml"/>
+<!-- Open Graph -->
+<meta content="website" property="og:type"/>
+<meta content="PPC, Google Ads &amp; Meta Ads | Globe Spark" property="og:title"/>
+<meta content="Plan and manage Google Ads and Meta campaigns with agreed budgets, clear conversion tracking, practical optimisation and transparent reporting." property="og:description"/>
+<meta content="https://globe-spark.vercel.app/ppc-google-meta-ads.html" property="og:url"/>
+<meta content="Globe Spark" property="og:site_name"/>
+<meta content="https://globe-spark.vercel.app/assets/globe-logo.png" property="og:image"/>
+<meta content="en_US" property="og:locale"/>
+<!-- Twitter Card -->
+<meta content="summary" name="twitter:card"/>
+<meta content="PPC, Google Ads &amp; Meta Ads | Globe Spark" name="twitter:title"/>
+<meta content="Plan and manage Google Ads and Meta campaigns with agreed budgets, clear conversion tracking, practical optimisation and transparent reporting." name="twitter:description"/>
+<meta content="https://globe-spark.vercel.app/assets/globe-logo.png" name="twitter:image"/>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&amp;family=Space+Grotesk:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Schema.org JSON-LD Structured Data -->
+
+<style>
+    /* ── Reset & Modern Design Tokens ────────────────────── */
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    :root {
+      --canvas: #F8FAFC;
+      --ink: #111827;
+      --ink-secondary: #374151;
+      --muted: #6B7280;
+      --cobalt: #2563EB;
+      --cobalt-deep: #1D4ED8;
+      --graphite: #0B1220;
+      --graphite-card: #131E33;
+      --lime: #06B6D4;
+      --lime-glow: rgba(6, 182, 212, 0.45);
+      --mist: #F1F5F9;
+      --mist-card: #FFFFFF;
+      --border: #E2E8F0;
+      --border-subtle: #F1F5F9;
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 24px;
+      --radius-xl: 32px;
+      --font-display: 'Space Grotesk', -apple-system, sans-serif;
+      --font-body: 'DM Sans', -apple-system, sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: var(--canvas);
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: geometricPrecision;
+      overflow-x: hidden;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    button {
+      font: inherit;
+      cursor: pointer;
+      border: none;
+      background: none;
+    }
+
+    img,
+    video {
+      max-width: 100%;
+      display: block;
+    }
+
+    .container {
+      width: min(1320px, calc(100% - 48px));
+      margin: 0 auto;
+    }
+
+    /* ── Typography Scale & Eyebrows ──────────────────────── */
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-body);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--cobalt);
+      margin-bottom: 12px;
+    }
+
+    .eyebrow-dark {
+      color: var(--cobalt);
+    }
+
+    .eyebrow-light {
+      color: var(--lime);
+    }
+
+    .eyebrow-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--lime);
+      box-shadow: 0 0 0 4px rgba(6, 182, 212, 0.25);
+    }
+
+    .sec-title {
+      font-family: var(--font-display);
+      font-size: clamp(30px, 3.8vw, 50px);
+      font-weight: 600;
+      line-height: 1.05;
+      letter-spacing: -0.045em;
+      color: var(--ink);
+      margin-bottom: 16px;
+    }
+
+    .sec-title span {
+      color: var(--cobalt);
+    }
+
+    .sec-title.text-white {
+      color: #FFFFFF;
+    }
+
+    .sec-title.text-white span {
+      color: var(--lime);
+    }
+
+    .sec-desc {
+      font-size: 16px;
+      color: var(--muted);
+      max-width: 640px;
+      line-height: 1.65;
+    }
+
+    .sec-desc.text-white {
+      color: rgba(255, 255, 255, 0.7);
+    }
+
+    .sec-head-split {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 32px;
+      margin-bottom: 48px;
+      flex-wrap: wrap;
+    }
+
+    /* ── Buttons ─────────────────────────────────────────── */
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 14px 26px;
+      border-radius: 999px;
+      background: var(--cobalt);
+      color: #fff;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 14px;
+      letter-spacing: -0.01em;
+      transition: transform 0.18s cubic-bezier(0.2, 0.7, 0.3, 1), background 0.18s ease, box-shadow 0.18s ease;
+      box-shadow: 0 4px 14px rgba(37, 99, 235, 0.25);
+    }
+
+    .btn-primary:hover {
+      background: var(--graphite);
+      color: #fff;
+      transform: translateY(-2px);
+      box-shadow: 0 8px 22px rgba(11, 18, 32, 0.22);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: #fff;
+      font-family: var(--font-display);
+      font-weight: 600;
+      font-size: 14px;
+      backdrop-filter: blur(8px);
+      transition: all 0.2s ease;
+    }
+
+    .btn-secondary:hover {
+      background: rgba(255, 255, 255, 0.22);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 20px;
+      border-radius: 999px;
+      background: transparent;
+      border: 1px solid var(--border);
+      color: var(--ink);
+      font-family: var(--font-display);
+      font-weight: 600;
+      font-size: 14px;
+      transition: all 0.2s ease;
+    }
+
+    .btn-outline:hover {
+      border-color: var(--cobalt);
+      color: var(--cobalt);
+      background: #F8FAFC;
+    }
+
+    /* ── Top Utility Strip ───────────────────────────────── */
+    .top-strip {
+      background: var(--graphite);
+      color: #F8FAFC;
+      font-size: 12.5px;
+    }
+
+    .top-strip-inner {
+      min-height: 44px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .top-contact {
+      display: flex;
+      align-items: center;
+      gap: clamp(14px, 2.5vw, 32px);
+    }
+
+    .top-contact a,
+    .top-contact span {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      color: #d1d9e2;
+      white-space: nowrap;
+    }
+
+    .top-contact a:hover {
+      color: #fff;
+    }
+
+    .top-contact svg {
+      color: var(--lime);
+    }
+
+    .social-icons {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .social-icons a {
+      width: 27px;
+      height: 27px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: var(--lime);
+      color: var(--graphite);
+      transition: transform 0.18s ease, background 0.18s ease;
+    }
+
+    .social-icons a:hover {
+      transform: translateY(-2px);
+      background: #22D3EE;
+    }
+
+    /* ── Sticky Header Navigation ────────────────────────── */
+    .main-nav {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(255, 255, 255, 0.88);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border-bottom: 1px solid rgba(226, 232, 240, 0.8);
+      transition: all 0.25s ease;
+    }
+
+    .nav-inner {
+      min-height: 74px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .nav-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 22px;
+      letter-spacing: -0.04em;
+      color: var(--graphite);
+      text-decoration: none;
+    }
+
+    .nav-brand img {
+      width: 45px;
+      height: 45px;
+      flex: 0 0 45px;
+      object-fit: contain;
+      border-radius: 50%;
+    }
+
+    .nav-menu {
+      display: flex;
+      align-items: center;
+      gap: clamp(14px, 2.4vw, 32px);
+    }
+
+    .nav-menu a {
+      text-decoration: none;
+      color: var(--ink-secondary);
+      font-weight: 500;
+      font-size: 14.5px;
+      transition: color 0.18s ease;
+      position: relative;
+    }
+
+    .nav-menu a:hover,
+    .nav-menu a.active {
+      color: var(--cobalt);
+    }
+
+    .btn-nav-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 11px 22px;
+      border-radius: 999px;
+      background: var(--cobalt);
+      color: #FFFFFF !important;
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 13.5px;
+      letter-spacing: -0.01em;
+      transition: transform 0.18s ease, background 0.18s ease;
+      box-shadow: 0 4px 14px rgba(37, 99, 235, 0.25);
+      text-decoration: none;
+    }
+
+    .btn-nav-cta:hover {
+      background: var(--graphite);
+      transform: translateY(-2px);
+    }
+
+    .nav-toggle {
+      display: none;
+      background: none;
+      border: none;
+      cursor: pointer;
+      color: var(--graphite);
+    }
+
+    .nav-toggle {
+      display: none;
+      color: var(--cobalt);
+      background: transparent;
+      border: none;
+      cursor: pointer;
+    }
+
+    .nav-menu .has-dropdown {
+      position: relative;
+    }
+
+    .nav-menu .dropdown {
+      position: absolute;
+      top: 100%;
+      left: 0;
+      min-width: 190px;
+      background: #fff;
+      border: 1px solid rgba(0, 0, 0, 0.08);
+      border-radius: 12px;
+      box-shadow: 0 16px 32px rgba(0, 0, 0, 0.12);
+      padding: 8px 0;
+      list-style: none;
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(8px);
+      transition: all 0.2s ease;
+      z-index: 1100;
+    }
+
+    .nav-menu .has-dropdown:hover .dropdown {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    .nav-menu .dropdown li a {
+      display: block;
+      padding: 10px 18px;
+      font-size: 0.88rem;
+      color: var(--ink);
+    }
+
+    .nav-menu .dropdown li a:hover {
+      background: var(--mist);
+      color: var(--cobalt);
+    }
+
+    /* ── Services Hero Section ────────────────────────────── */
+    .services-hero-wrap {
+      background: var(--graphite);
+      position: relative;
+      overflow: hidden;
+      padding: 80px 0 90px;
+      color: #fff;
+    }
+
+    .services-hero-bg {
+      position: absolute;
+      inset: 0;
+      opacity: 0.22;
+      pointer-events: none;
+      overflow: hidden;
+    }
+
+    .services-hero-bg video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .services-hero-glow {
+      position: absolute;
+      top: -20%;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 800px;
+      height: 600px;
+      background: radial-gradient(circle, rgba(37, 99, 235, 0.35) 0%, rgba(6, 182, 212, 0.15) 45%, transparent 70%);
+      border-radius: 50%;
+      pointer-events: none;
+      filter: blur(50px);
+    }
+
+    .services-hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 840px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 18px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      backdrop-filter: blur(10px);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--lime);
+      margin-bottom: 24px;
+    }
+
+    .badge-pulse {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--lime);
+      box-shadow: 0 0 0 4px rgba(6, 182, 212, 0.3);
+      animation: pulseGlow 2s infinite;
+    }
+
+    @keyframes pulseGlow {
+      0% {
+        box-shadow: 0 0 0 0 rgba(6, 182, 212, 0.5);
+      }
+
+      70% {
+        box-shadow: 0 0 0 8px rgba(6, 182, 212, 0);
+      }
+
+      100% {
+        box-shadow: 0 0 0 0 rgba(6, 182, 212, 0);
+      }
+    }
+
+    .services-hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(34px, 4.8vw, 60px);
+      font-weight: 700;
+      line-height: 1.06;
+      letter-spacing: -0.05em;
+      margin-bottom: 20px;
+    }
+
+    .services-hero-title span {
+      background: linear-gradient(135deg, #60A5FA 0%, #22D3EE 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .services-hero-sub {
+      font-size: clamp(16px, 1.8vw, 19px);
+      color: rgba(255, 255, 255, 0.76);
+      line-height: 1.65;
+      margin: 0 auto 36px;
+      max-width: 680px;
+    }
+
+    .hero-cta-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 40px;
+    }
+
+    .hero-stats-row {
+      display: inline-flex;
+      align-items: center;
+      gap: clamp(16px, 3vw, 40px);
+      padding: 14px 28px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(12px);
+    }
+
+    .hero-stat-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      color: rgba(255, 255, 255, 0.85);
+    }
+
+    .hero-stat-item strong {
+      color: #fff;
+      font-family: var(--font-display);
+      font-size: 15px;
+    }
+
+    /* ── Platform Marquee ────────────────────────────────── */
+    .marquee-scroller-wrap {
+      background: #090F1C;
+      border-top: 1px solid rgba(255, 255, 255, 0.07);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+      padding: 18px 0;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .marquee-label-tag {
+      text-align: center;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.4);
+      margin-bottom: 12px;
+    }
+
+    .marquee-track {
+      display: flex;
+      gap: 24px;
+      width: max-content;
+      animation: marqueeScroll 28s linear infinite;
+    }
+
+    .marquee-track:hover {
+      animation-play-state: paused;
+    }
+
+    @keyframes marqueeScroll {
+      0% {
+        transform: translateX(0);
+      }
+
+      100% {
+        transform: translateX(-50%);
+      }
+    }
+
+    .marquee-card {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 8px 18px;
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 999px;
+      white-space: nowrap;
+      font-size: 13px;
+      font-weight: 500;
+      color: rgba(255, 255, 255, 0.8);
+      transition: all 0.2s ease;
+    }
+
+    .marquee-card:hover {
+      background: rgba(255, 255, 255, 0.09);
+      border-color: rgba(255, 255, 255, 0.2);
+      color: #fff;
+    }
+
+    .marquee-card img {
+      width: 18px;
+      height: 18px;
+      object-fit: contain;
+    }
+
+    /* ── Category Filter Bar ─────────────────────────────── */
+    .filter-section {
+      padding: 40px 0 20px;
+      position: sticky;
+      top: 76px;
+      z-index: 900;
+      background: rgba(248, 250, 252, 0.92);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .filter-tabs {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      overflow-x: auto;
+      padding-bottom: 8px;
+      scrollbar-width: none;
+    }
+
+    .filter-tabs::-webkit-scrollbar {
+      display: none;
+    }
+
+    .filter-btn {
+      padding: 10px 20px;
+      border-radius: 999px;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      color: var(--ink-secondary);
+      font-family: var(--font-display);
+      font-size: 13.5px;
+      font-weight: 600;
+      white-space: nowrap;
+      transition: all 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .filter-btn:hover {
+      border-color: var(--cobalt);
+      color: var(--cobalt);
+    }
+
+    .filter-btn.active {
+      background: var(--cobalt);
+      border-color: var(--cobalt);
+      color: #FFFFFF;
+      box-shadow: 0 4px 12px rgba(37, 99, 235, 0.25);
+    }
+
+    /* ── Modern Services Grid ────────────────────────────── */
+    .services-main-sec {
+      padding: 60px 0 100px;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+      gap: 28px;
+    }
+
+    .service-bento-card {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 36px 32px;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.28s cubic-bezier(0.2, 0.8, 0.2, 1), box-shadow 0.28s ease, border-color 0.28s ease;
+    }
+
+    .service-bento-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--cobalt), var(--lime));
+      opacity: 0;
+      transition: opacity 0.25s ease;
+    }
+
+    .service-bento-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 20px 40px rgba(11, 18, 32, 0.07);
+      border-color: rgba(37, 99, 235, 0.3);
+    }
+
+    .service-bento-card:hover::before {
+      opacity: 1;
+    }
+
+    .card-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      margin-bottom: 24px;
+    }
+
+    .service-icon-wrap {
+      width: 58px;
+      height: 58px;
+      border-radius: var(--radius-md);
+      background: var(--mist);
+      border: 1px solid var(--border);
+      display: grid;
+      place-items: center;
+      font-size: 24px;
+      color: var(--cobalt);
+      transition: transform 0.25s ease, background 0.25s ease;
+    }
+
+    .service-bento-card:hover .service-icon-wrap {
+      transform: scale(1.08);
+      background: #EFF6FF;
+      border-color: rgba(37, 99, 235, 0.2);
+    }
+
+    .card-category-tag {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--mist);
+      color: var(--muted);
+    }
+
+    .service-bento-card h3 {
+      font-family: var(--font-display);
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      color: var(--ink);
+      margin-bottom: 12px;
+      line-height: 1.25;
+    }
+
+    .service-bento-card p {
+      font-size: 14.5px;
+      color: var(--muted);
+      line-height: 1.6;
+      margin-bottom: 24px;
+    }
+
+    .service-features-list {
+      list-style: none;
+      margin-bottom: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .service-features-list li {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 13.5px;
+      font-weight: 500;
+      color: var(--ink-secondary);
+    }
+
+    .service-features-list li svg {
+      color: var(--cobalt);
+      flex-shrink: 0;
+    }
+
+    .service-tags-wrap {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 28px;
+    }
+
+    .service-tag {
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: var(--mist);
+      color: var(--cobalt-deep);
+    }
+
+    .card-action-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+    }
+
+    .card-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-family: var(--font-display);
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--cobalt);
+      transition: gap 0.2s ease, color 0.2s ease;
+    }
+
+    .card-link:hover {
+      gap: 10px;
+      color: var(--graphite);
+    }
+
+    .card-num {
+      font-family: var(--font-display);
+      font-size: 14px;
+      font-weight: 700;
+      color: #CBD5E1;
+    }
+
+    /* ── Metrics Banner (Dark Contrast) ──────────────────── */
+    .metrics-banner {
+      background: var(--graphite);
+      color: #FFFFFF;
+      padding: 70px 0;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .metrics-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 32px;
+      text-align: center;
+    }
+
+    .metric-item {
+      padding: 16px 12px;
+      border-right: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .metric-item:last-child {
+      border-right: none;
+    }
+
+    .metric-num {
+      font-family: var(--font-display);
+      font-size: clamp(36px, 4.5vw, 56px);
+      font-weight: 700;
+      letter-spacing: -0.04em;
+      color: #FFFFFF;
+      margin-bottom: 6px;
+    }
+
+    .metric-lbl {
+      font-size: 13.5px;
+      color: rgba(255, 255, 255, 0.65);
+      font-weight: 500;
+    }
+
+    /* ── 4-Step Interactive Process Machine ───────────────── */
+    .process-sec {
+      padding: 100px 0;
+      background: var(--canvas);
+    }
+
+    .process-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .process-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .process-btn {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      padding: 20px 24px;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      text-align: left;
+      transition: all 0.25s ease;
+    }
+
+    .process-btn:hover {
+      border-color: var(--cobalt);
+      transform: translateX(4px);
+    }
+
+    .process-btn.active {
+      background: var(--graphite);
+      color: #FFFFFF;
+      border-color: var(--graphite);
+      box-shadow: 0 12px 28px rgba(11, 18, 32, 0.15);
+    }
+
+    .process-btn .step-idx {
+      font-family: var(--font-display);
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--cobalt);
+    }
+
+    .process-btn.active .step-idx {
+      color: var(--lime);
+    }
+
+    .process-btn div strong {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 16px;
+      font-weight: 700;
+      margin-bottom: 2px;
+    }
+
+    .process-btn div small {
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .process-btn.active div small {
+      color: rgba(255, 255, 255, 0.65);
+    }
+
+    .process-btn svg {
+      margin-left: auto;
+      color: var(--muted);
+      transition: transform 0.2s ease;
+    }
+
+    .process-btn.active svg {
+      color: var(--lime);
+      transform: translateX(4px);
+    }
+
+    .process-display {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: var(--radius-xl);
+      padding: clamp(32px, 4vw, 56px);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.04);
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+
+    .process-display .tag {
+      align-self: flex-start;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: #EFF6FF;
+      color: var(--cobalt);
+    }
+
+    .process-display h3 {
+      font-family: var(--font-display);
+      font-size: clamp(24px, 2.8vw, 36px);
+      font-weight: 700;
+      letter-spacing: -0.04em;
+      color: var(--ink);
+    }
+
+    .process-display p {
+      font-size: 16px;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+
+    /* ── FAQ Section ─────────────────────────────────────── */
+    .faq-sec {
+      padding: 90px 0;
+      background: #FFFFFF;
+      border-top: 1px solid var(--border);
+    }
+
+    .faq-list {
+      max-width: 820px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .faq-item {
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+      background: var(--canvas);
+    }
+
+    .faq-item.open {
+      border-color: var(--cobalt);
+      box-shadow: 0 8px 20px rgba(37, 99, 235, 0.08);
+      background: #FFFFFF;
+    }
+
+    .faq-toggle {
+      width: 100%;
+      text-align: left;
+      padding: 22px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      font-family: var(--font-display);
+      font-size: 16.5px;
+      font-weight: 700;
+      color: var(--ink);
+      background: none;
+      border: none;
+      cursor: pointer;
+    }
+
+    .faq-toggle svg {
+      flex-shrink: 0;
+      color: var(--cobalt);
+      transition: transform 0.25s ease;
+    }
+
+    .faq-item.open .faq-toggle svg {
+      transform: rotate(180deg);
+    }
+
+    .faq-content {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.35s ease, padding 0.35s ease;
+      padding: 0 24px;
+    }
+
+    .faq-item.open .faq-content {
+      max-height: 250px;
+      padding: 0 24px 22px;
+    }
+
+    .faq-content p {
+      font-size: 15px;
+      color: var(--muted);
+      line-height: 1.7;
+    }
+
+    /* ── Signal-Style Interactive Contact & Office Section ── */
+    .signal-stage-wrap {
+      background: var(--graphite);
+      color: #FFFFFF;
+      padding: 90px 0 100px;
+      position: relative;
+    }
+
+    .signal-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr;
+      gap: 48px;
+      align-items: stretch;
+    }
+
+    .signal-info-card {
+      background: var(--graphite-card);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: var(--radius-xl);
+      padding: clamp(32px, 4vw, 50px);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .signal-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 16px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--lime);
+      margin-bottom: 20px;
+    }
+
+    .signal-info-card h3 {
+      font-family: var(--font-display);
+      font-size: clamp(26px, 3.2vw, 40px);
+      font-weight: 700;
+      letter-spacing: -0.04em;
+      line-height: 1.15;
+      margin-bottom: 16px;
+    }
+
+    .signal-info-card p {
+      font-size: 15.5px;
+      color: rgba(255, 255, 255, 0.7);
+      line-height: 1.65;
+      margin-bottom: 32px;
+    }
+
+    .contact-chips-list {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-bottom: 36px;
+    }
+
+    .contact-chip-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      padding: 12px 18px;
+      border-radius: var(--radius-sm);
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      font-size: 14px;
+      color: #FFFFFF;
+      transition: all 0.2s ease;
+    }
+
+    .contact-chip-item:hover {
+      background: rgba(255, 255, 255, 0.08);
+      border-color: var(--lime);
+      color: var(--lime);
+    }
+
+    .contact-chip-item svg {
+      color: var(--lime);
+      flex-shrink: 0;
+    }
+
+    .signal-map-embed {
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      height: 200px;
+    }
+
+    .signal-map-embed iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    /* Contact Form Box */
+    .signal-form-box {
+      background: #FFFFFF;
+      color: var(--ink);
+      border-radius: var(--radius-xl);
+      padding: clamp(32px, 4vw, 48px);
+      box-shadow: 0 24px 48px rgba(0, 0, 0, 0.25);
+    }
+
+    .signal-form-box h3 {
+      font-family: var(--font-display);
+      font-size: 26px;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      margin-bottom: 8px;
+    }
+
+    .signal-form-box p {
+      font-size: 14.5px;
+      color: var(--muted);
+      margin-bottom: 24px;
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+    }
+
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%;
+      padding: 13px 18px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--border);
+      background: #F8FAFC;
+      font-family: var(--font-body);
+      font-size: 14.5px;
+      color: var(--ink);
+      outline: none;
+      transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
+    }
+
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      background: #FFFFFF;
+      border-color: var(--cobalt);
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.12);
+    }
+
+    .btn-submit-form {
+      width: 100%;
+      padding: 15px 24px;
+      border-radius: 999px;
+      background: var(--cobalt);
+      color: #FFFFFF;
+      font-family: var(--font-display);
+      font-size: 15px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      box-shadow: 0 4px 16px rgba(37, 99, 235, 0.25);
+      transition: all 0.2s ease;
+    }
+
+    .btn-submit-form:hover {
+      background: var(--graphite);
+      transform: translateY(-2px);
+    }
+
+    .form-divider {
+      display: flex;
+      align-items: center;
+      margin: 18px 0;
+      text-align: center;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .form-divider::before,
+    .form-divider::after {
+      content: '';
+      flex: 1;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .form-divider span {
+      padding: 0 12px;
+    }
+
+    .btn-wa-direct {
+      width: 100%;
+      padding: 13px 20px;
+      border-radius: 999px;
+      background: #25D366;
+      color: #FFFFFF;
+      font-family: var(--font-display);
+      font-size: 14.5px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      transition: all 0.2s ease;
+    }
+
+    .btn-wa-direct:hover {
+      background: #1eb956;
+      transform: translateY(-2px);
+    }
+
+    /* ── Footer (Multi-Column Modern System) ─────────────── */
+    footer {
+      background: #090F1C;
+      color: rgba(255, 255, 255, 0.6);
+      padding: 80px 0 32px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      font-size: 14px;
+    }
+
+    .footer-top {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: clamp(28px, 4vw, 48px);
+      padding-bottom: 56px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .footer-brand p {
+      margin-top: 14px;
+      font-size: 14px;
+      line-height: 1.6;
+      max-width: 320px;
+    }
+
+    .footer-col h5 {
+      font-family: var(--font-display);
+      font-size: 14px;
+      font-weight: 700;
+      color: #FFFFFF;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 18px;
+    }
+
+    .footer-col ul {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+    }
+
+    .footer-col a {
+      color: rgba(255, 255, 255, 0.65);
+      transition: color 0.18s ease;
+    }
+
+    .footer-col a:hover {
+      color: #FFFFFF;
+    }
+
+    .footer-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      padding-top: 32px;
+      flex-wrap: wrap;
+      font-size: 13px;
+    }
+
+    .footer-locations {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+    }
+
+    .footer-locations a {
+      color: rgba(255, 255, 255, 0.5);
+      transition: color 0.2s ease;
+    }
+
+    .footer-locations a:hover {
+      color: var(--lime);
+    }
+
+    /* ── Responsive Adaptations ──────────────────────────── */
+    @media (max-width: 1024px) {
+      .footer-top {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .sec-head-split {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+      }
+
+      .metrics-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .metric-item:nth-child(2) {
+        border-right: none;
+      }
+
+      .signal-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .process-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .top-strip {
+        display: none;
+      }
+
+      .nav-menu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: #FFFFFF;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 20px 24px 28px;
+        gap: 14px;
+        border-bottom: 1px solid var(--border);
+        box-shadow: 0 16px 36px rgba(0, 0, 0, 0.12);
+        z-index: 1200;
+      }
+
+      .nav-menu.open {
+        display: flex;
+        animation: mobMenuFade 0.22s ease-out forwards;
+      }
+
+      .nav-menu a {
+        font-size: 15px;
+        font-weight: 600;
+        padding: 8px 0;
+        width: 100%;
+        border-bottom: 1px solid #F1F5F9;
+        color: #111827;
+      }
+
+      .nav-menu .has-dropdown {
+        width: 100%;
+        position: static;
+      }
+
+      .nav-menu .dropdown {
+        position: static;
+        opacity: 1;
+        visibility: visible;
+        transform: none;
+        box-shadow: none;
+        border: none;
+        padding: 6px 0 6px 14px;
+        background: transparent;
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+      }
+
+      .nav-menu .dropdown li a {
+        padding: 6px 0;
+        font-size: 14px;
+        border-bottom: none;
+        color: var(--muted);
+      }
+
+      .nav-menu .btn-nav-cta {
+        width: 100%;
+        text-align: center;
+        margin-top: 8px;
+        padding: 12px 20px;
+        justify-content: center;
+      }
+
+      .nav-toggle {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 44px;
+        height: 44px;
+        border-radius: 8px;
+        border: 1px solid var(--border);
+        background: #fff;
+        cursor: pointer;
+        color: var(--cobalt);
+      }
+
+      .services-hero-wrap {
+        padding: 80px 0 60px;
+      }
+
+      .services-hero-title {
+        font-size: clamp(26px, 6.4vw, 42px);
+      }
+
+      .hero-cta-row {
+        flex-direction: column;
+        width: 100%;
+      }
+
+      .hero-cta-row .btn-primary,
+      .hero-cta-row .btn-secondary {
+        width: 100%;
+        text-align: center;
+        justify-content: center;
+      }
+
+      .services-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-top {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+        gap: 14px;
+      }
+
+      .footer-locations {
+        justify-content: center;
+      }
+
+      .hero-stats-row {
+        flex-direction: column;
+        border-radius: var(--radius-md);
+        width: 100%;
+        gap: 12px;
+      }
+
+      .metric-item {
+        border-right: none;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      }
+    }
+
+    @keyframes mobMenuFade {
+      from {
+        opacity: 0;
+        transform: translateY(-8px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+<link href="/seo-content.css" rel="stylesheet"/>
+
+<link href="/service-nav.css" rel="stylesheet"/>
+<script defer="" src="/service-nav.js"></script>
+<link href="/service-detail.css" rel="stylesheet"/><script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://globe-spark.vercel.app/ppc-google-meta-ads.html#webpage",
+      "url": "https://globe-spark.vercel.app/ppc-google-meta-ads.html",
+      "name": "PPC, Google Ads & Meta Ads | Globe Spark",
+      "description": "Plan and manage Google Ads and Meta campaigns with agreed budgets, clear conversion tracking, practical optimisation and transparent reporting.",
+      "inLanguage": "en",
+      "breadcrumb": {
+        "@id": "https://globe-spark.vercel.app/ppc-google-meta-ads.html#breadcrumb"
+      },
+      "mainEntity": {
+        "@id": "https://globe-spark.vercel.app/ppc-google-meta-ads.html#service"
+      }
+    },
+    {
+      "@type": "Service",
+      "@id": "https://globe-spark.vercel.app/ppc-google-meta-ads.html#service",
+      "name": "PPC, Google Ads & Meta Media Buying",
+      "serviceType": "PPC, Google Ads & Meta Media Buying",
+      "description": "Plan and manage Google Ads and Meta campaigns with agreed budgets, clear conversion tracking, practical optimisation and transparent reporting.",
+      "provider": {
+        "@type": "Organization",
+        "name": "Globe Spark",
+        "url": "https://globe-spark.vercel.app/",
+        "logo": "https://globe-spark.vercel.app/assets/globe-logo.png"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "India"
+      },
+      "mainEntityOfPage": {
+        "@id": "https://globe-spark.vercel.app/ppc-google-meta-ads.html#webpage"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://globe-spark.vercel.app/ppc-google-meta-ads.html#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://globe-spark.vercel.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://globe-spark.vercel.app/services.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "PPC, Google Ads & Meta Media Buying",
+          "item": "https://globe-spark.vercel.app/ppc-google-meta-ads.html"
+        }
+      ]
+    }
+  ]
+}</script></head>
+<body>
+<div class="top-strip">
+<div class="container top-strip-inner">
+<div class="top-contact">
+<a href="tel:+918219797895">
+<svg fill="none" height="14" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="14">
+<path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+</svg>
+          +91 82197 97895
+        </a>
+<a href="mailto:globeespark@gmail.com">
+<svg fill="none" height="14" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="14">
+<path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+<polyline points="22,6 12,13 2,6"></polyline>
+</svg>
+          globeespark@gmail.com
+        </a>
+<span>
+<svg fill="none" height="14" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="14">
+<path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+<circle cx="12" cy="10" r="3"></circle>
+</svg>
+          Lagru, Kangra, Himachal Pradesh
+        </span>
+</div>
+<div class="social-icons">
+<a aria-label="WhatsApp" href="https://wa.me/918219797895">
+<svg fill="currentColor" height="14" viewbox="0 0 24 24" width="14">
+<path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2z"></path>
+</svg>
+</a>
+</div>
+</div>
+</div>
+<header class="main-nav">
+<div class="container nav-inner">
+<a class="nav-brand" href="/">
+<img alt="Globe Spark logo" decoding="async" height="45" src="https://i.ibb.co/1GKxQwGr/Globe-Spark-Circular-Tech-Badge.png" width="45"/>
+<span>Globe Spark</span>
+</a>
+<nav aria-label="Primary" class="nav-menu" id="primary-navigation">
+<a href="/">Home</a>
+<div class="has-dropdown services-dropdown"><a aria-haspopup="true" class="active" href="/services.html">Services</a><ul aria-label="Services" class="dropdown"><li><a href="/services.html">All Services</a></li><li><a href="/seo-services.html">Search Engine Optimization (SEO)</a></li><li><a href="/technical-seo-audits.html">Deep-Dive Technical SEO Audits</a></li><li><a href="/content-marketing.html">Content Marketing</a></li><li><a href="/link-outreach-digital-pr.html">Link Outreach &amp; Digital PR</a></li><li><a href="/social-media-strategy.html">Social Media &amp; Distribution Strategy</a></li><li><a href="/local-seo-google-business-profile.html">Local SEO &amp; Google Business Profile</a></li><li><a href="/ppc-google-meta-ads.html">PPC, Google Ads &amp; Meta Media Buying</a></li><li><a href="/website-design-builds.html">Website Design &amp; Builds</a></li><li><a href="/email-marketing-automation.html">Email Marketing &amp; Lifecycle Automation</a></li><li><a href="/conversion-rate-optimization.html">Conversion Rate Optimization (CRO)</a></li><li><a href="/online-reputation-management.html">Online Reputation &amp; Review Management</a></li><li><a href="/analytics-ga4-reporting.html">Analytics, GA4 &amp; Reporting</a></li></ul></div>
+<a href="why.html">Why Us</a>
+<a href="process.html">Process</a>
+<a href="team.html">Team</a>
+<a href="blog.html">Blog</a>
+<a href="contact.html">Contact</a>
+<div class="has-dropdown">
+<a href="locations.html">Locations</a>
+<ul class="dropdown">
+<li><a href="locations.html">All Locations</a></li>
+<li><a href="dharamshala.html">Dharamshala</a></li>
+<li><a href="shimla.html">Shimla</a></li>
+<li><a href="solan.html">Solan</a></li>
+<li><a href="hamirpur.html">Hamirpur</a></li>
+</ul>
+</div>
+<a class="btn-nav-cta" href="contact.html">Get Free Audit →</a>
+</nav>
+<button aria-label="Menu" class="nav-toggle" onclick="toggleMobNav()">
+<svg fill="none" height="26" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24" width="26">
+<line x1="3" x2="21" y1="12" y2="12"></line>
+<line x1="3" x2="21" y1="6" y2="6"></line>
+<line x1="3" x2="21" y1="18" y2="18"></line>
+</svg>
+</button>
+</div>
+</header>
+<main class="service-detail-main">
+  <section class="service-detail-hero">
+    <div class="container service-detail-hero-inner">
+      <nav class="service-detail-breadcrumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="/services.html">Services</a></li><li><span aria-current="page">PPC, Google Ads &amp; Meta Media Buying</span></li></ol></nav>
+      <div class="service-detail-heading">
+        <span class="service-detail-eyebrow"><span aria-hidden="true"></span> Globe Spark service · Kangra, Himachal Pradesh</span>
+        <h1>PPC, Google Ads &amp; Meta Media Buying</h1>
+        <p class="service-detail-lead">Globe Spark plans and manages Google Ads and Meta advertising for businesses in India. Campaign scope, platform spend and management fees are agreed before work begins. Work can cover campaign structure, targeting, creative, landing-page review, measurement and reporting. The plan starts with a measurable business goal, not a promise of leads or sales.</p>
+        <div class="service-detail-actions">
+          <a class="service-cta-primary" href="/contact.html">Discuss your project <span aria-hidden="true">→</span></a>
+          <a class="service-cta-secondary" href="/services.html">Explore all services</a>
+        </div>
+      </div>
+      <div class="service-detail-location">Serving businesses in India · Project scope is agreed before work begins.</div>
+    </div>
+  </section>
+  <section class="service-detail-body">
+    <div class="container service-detail-layout">
+      <article class="service-article">
+
+
+<p>Based in Lagru, Kangra, Himachal Pradesh, Globe Spark serves startups, local businesses and e-commerce brands. Paid ads can reach searchers or introduce products to potential customers. The offer, website and follow-up process should be ready.</p>
+<h2>What PPC and media buying include</h2>
+<p>Pay-per-click (PPC) is an advertising model in which the advertiser pays for clicks, though platforms may use other bidding and billing arrangements. Media buying plans paid placements, audiences, objectives, budgets and creative.</p>
+<p>Google Ads reaches people through search and other campaign types. Meta Ads can reach people across Facebook, Instagram and other Meta placements. Search can meet existing demand; social placements can introduce an offer to people who may not be searching. The choice depends on the product, customer journey, creative and conversion goal. Paid advertising can complement <a href="/seo-services.html">Search Engine Optimization (SEO)</a>, but ad spend does not guarantee organic rankings.</p>
+<h2>Who this service can help</h2>
+<p>Paid campaigns may suit a business with a clear offer and next step: a purchase, qualified enquiry, appointment or store visit. Local providers may need leads in a defined area; e-commerce brands may promote selected products; startups may test an offer before expanding.</p>
+<p>Choose a channel based on customer behaviour: Google Search may fit existing demand, while Meta may suit visual offers or audience discovery. If using both, avoid dividing a limited budget across too many campaigns to learn from results.</p>
+<p>Paid media may be premature if the offer is unclear, availability is unreliable, enquiry response is slow, or the website cannot complete a purchase or enquiry. Address that constraint before increasing traffic. If improving the on-site journey is the main need, see <a href="/conversion-rate-optimization.html">conversion rate optimization</a>; page development is included only when agreed.</p>
+<h2>Scope and deliverables</h2>
+<p>Project planning may cover the objective, audience or search intent, geography, platform, campaign structure, budget and conversion action. Google Search may include keyword themes, match settings, ad groups, copy and negative keywords. Meta may include objectives, audiences, placements and creative formats.</p>
+<p>Depending on the agreement, deliverables may include:</p>
+<ul>
+<li>Review of existing ad accounts, settings and available campaign history.</li>
+<li>Campaign setup or revisions, targeting, ad copy or creative direction, and pre-launch checks.</li>
+<li>Landing-page review for relevance, mobile use and the route from click to action. Page development is separate unless included.</li>
+<li>Conversion measurement planning or implementation, subject to access, website setup, consent and developer needs.</li>
+<li>Review of spend, delivery, search terms or audience and creative signals, agreed adjustments and reporting.</li>
+</ul>
+<p>Platform charges are separate from management fees. Globe Spark publishes no standard rate card or universal media-spend level. Budget should reflect the value of a valid customer action, market conditions and affordable testing. The client approves spend and material budget changes.</p>
+<h2>How the work proceeds</h2>
+<p><strong>1. Agree the objective.</strong> Define the offer, customer, market, capacity and desired action. A purchase, qualified enquiry and page view are different outcomes. Agree what counts as success and what is outside scope.</p>
+<p><strong>2. Check the conversion path.</strong> Review available accounts, landing pages, forms or checkout, and analytics. Identify blockers such as a broken form or unavailable product. Decide whether to fix them before launch or record them as risks.</p>
+<p><strong>3. Choose the channel and structure.</strong> Select Google Ads, Meta Ads or both based on intent, creative, geography and budget. Confirm targeting approach, objective, exclusions, assets and budget. Separate campaigns when distinct goals need separate reporting.</p>
+<p><strong>4. Configure and check.</strong> Prepare the agreed campaigns and verify URLs, mobile behaviour, conversion actions, locations, budgets and ad content. Google and Meta review ads under their own rules and decide whether to approve them.</p>
+<p><strong>5. Review and adjust.</strong> Check delivery, event tracking and business value. Changes may include budget, search-term exclusions, audience, placement or creative. Google notes that Smart Bidding can need conversion cycles to adapt after a significant change to its optimisation goal (<a href="https://support.google.com/google-ads/answer/1722022?hl=en" rel="noopener noreferrer" target="_blank">conversion measurement guidance</a>). Adjustments follow evidence, not a preset promise.</p>
+<h2>What to prepare before a campaign</h2>
+<p>Prepare the offer, target customer, geography, price or order value, differentiators and claims requiring approval. Define qualified leads and follow-up ownership. E-commerce clients should identify priority products, stock and shipping limits, and checkout details.</p>
+<p>Arrange appropriate access to Google Ads or Meta Business tools, the website or store and available analytics. Share past campaign records, brand guidance, creative, landing-page links and wording or image restrictions. Use an agreed secure access method rather than sending passwords in ordinary messages. The business supplies accurate claims, legal terms and product information.</p>
+<p>Tracking may require a developer or site administrator to install or test tags, events or integrations. Agree who handles this work. Google says advertisers should explain data collection and obtain consent where required by law or applicable policy. Account access alone does not confirm tracking is correct.</p>
+<h2>Measurement and realistic expectations</h2>
+<p>Choose a primary business outcome before launch, such as a purchase, qualified form submission or call meeting an agreed threshold. Treat page views or button clicks as diagnostic signals unless they are valuable goals themselves. Google distinguishes primary conversion actions used for bidding from secondary actions used for observation; incorrect settings can steer automated bidding toward the wrong event (<a href="https://support.google.com/google-ads/answer/1722022?hl=en" rel="noopener noreferrer" target="_blank">Google Ads conversion measurement</a>).</p>
+<p>Test that events fire at the intended point and appear in the right account. Compare platform reporting with website, store or CRM records. Attribution can differ across platforms; consent, reporting windows and implementation gaps also affect totals. Agree a business source of truth where feasible.</p>
+<p>Meta's Conversions API can send marketing events from a server, website platform, app or CRM. Meta recommends verifying event receipt and deduplication when both Pixel and Conversions API report the same event (<a href="https://developers.facebook.com/documentation/ads-commerce/conversions-api" rel="noopener noreferrer" target="_blank">Meta Conversions API</a>). Setup depends on technical access and does not remove privacy or consent responsibilities.</p>
+<p>Results vary with competition, budget, offer, demand, creative, landing-page experience, availability and follow-up. Early data may show delivery or tracking problems without establishing a stable cost per sale or lead. Forecasts are estimates, not guarantees. Campaigns can be changed or paused when evidence or business conditions call for it.</p>
+<p>Google and Meta can reject or re-review ads and restrict accounts. Google requires ads and destinations to meet its policies and applicable laws (<a href="https://support.google.com/adspolicy/answer/6008942?hl=en" rel="noopener noreferrer" target="_blank">Google Ads policies</a>); Meta makes advertisers responsible for following its Advertising Standards and applicable laws (<a href="https://transparency.meta.com/policies/ad-standards/" rel="noopener noreferrer" target="_blank">Meta Advertising Standards</a>). Globe Spark can prepare campaigns for review and help address issues within scope, but cannot guarantee approval, uninterrupted delivery, a particular return or a set volume of enquiries.</p>
+<h2>Frequently asked questions</h2>
+<h3>Do you manage both Google Ads and Meta Ads?</h3>
+<p>The service can cover either platform or both. The recommendation depends on the goal, customer behaviour, creative and budget. If both are used, the plan defines each channel's role and how results will be compared.</p>
+<h3>How much should we spend on ads?</h3>
+<p>There is no published standard spend level or rate card. Media budget and management fees are agreed before work begins. A suitable budget depends on the market, conversion value, campaign structure and affordable testing.</p>
+<h3>Can you guarantee leads, sales or return on ad spend?</h3>
+<p>No. Outcomes depend on demand, competition, offer, website experience and fulfilment as well as campaign settings. Globe Spark can agree goals, monitor measures and adjust campaigns, but cannot guarantee results.</p>
+<h3>Do you build landing pages or create all ad assets?</h3>
+<p>A landing-page review, ad copy or creative direction may be included when agreed. Page development, extensive design and production of every asset are not assumed; the scope defines deliverables and responsibilities.</p>
+<h3>Can you set up conversion tracking?</h3>
+<p>Planning or setup may be included when account and website access are available. Some work requires a developer, consent configuration or CRM support. Events should be tested before they guide bidding or performance decisions.</p>
+<h3>What happens if an ad is disapproved?</h3>
+<p>Review the reason against current platform rules and the destination. Editing or requesting a review may be appropriate, but the platform decides whether to approve an ad or restrict an account. Ads can be reviewed again after launch.</p>
+<section aria-labelledby="service-sources-title" class="service-sources"><h2 id="service-sources-title">Sources and platform guidance</h2>
+<ul>
+<li><a href="https://support.google.com/google-ads/answer/1722022?hl=en" rel="noopener noreferrer" target="_blank">Google Ads Help: About conversion measurement</a> — conversion actions, primary and secondary settings, Smart Bidding signals, tracking checks and privacy responsibilities.</li>
+<li><a href="https://developers.facebook.com/documentation/ads-commerce/conversions-api" rel="noopener noreferrer" target="_blank">Meta for Developers: Conversions API</a> — event sources, implementation steps and event verification and deduplication.</li>
+<li><a href="https://support.google.com/adspolicy/answer/6008942?hl=en" rel="noopener noreferrer" target="_blank">Google Ads Help: Google Ads policies</a> — ad and destination requirements, enforcement and advertiser responsibilities.</li>
+<li><a href="https://transparency.meta.com/policies/ad-standards/" rel="noopener noreferrer" target="_blank">Meta Transparency Center: Introduction to the Advertising Standards</a> — ad review, policy enforcement and advertiser responsibilities.</li>
+</ul></section>
+      </article>
+      <aside class="service-detail-sidebar" aria-label="Project information and related services">
+        <section class="service-sidebar-card">
+          <span class="service-sidebar-kicker">A clear starting point</span>
+          <h2>Agree the scope before work begins</h2>
+          <p>Set the project goal, deliverables, access, approvals and review measures with Globe Spark before implementation starts.</p>
+          <ol>
+            <li>Clarify the business need.</li>
+            <li>Confirm responsibilities and inputs.</li>
+            <li>Choose a practical review point.</li>
+          </ol>
+          <a class="service-sidebar-cta" href="/contact.html">Start a conversation <span aria-hidden="true">→</span></a>
+        </section>
+        <section class="service-related-card">
+          <h2>Related services</h2>
+          <ul><li><a href="/conversion-rate-optimization.html">Conversion Rate Optimization (CRO)</a></li><li><a href="/analytics-ga4-reporting.html">Analytics, GA4 &amp; Reporting</a></li><li><a href="/seo-services.html">Search Engine Optimization (SEO)</a></li></ul>
+          <a class="service-related-all" href="/services.html">View the full service list</a>
+        </section>
+      </aside>
+    </div>
+  </section>
+</main>
+<footer>
+<div class="container footer-top">
+<div class="footer-brand">
+<a class="nav-brand" href="/">
+<img alt="Globe Spark logo" decoding="async" height="45" src="https://i.ibb.co/1GKxQwGr/Globe-Spark-Circular-Tech-Badge.png" width="45"/>
+<span style="color:#fff;">Globe Spark</span>
+</a>
+<p>SEO and digital marketing services based in Kangra,
+          Himachal Pradesh. Project scope is agreed before work begins.</p>
+</div>
+<div class="footer-col">
+<h5>Core Services</h5>
+<ul>
+<li><a href="/seo-services.html">Search Engine Optimization</a></li>
+<li><a href="/local-seo-google-business-profile.html">Local SEO &amp; Google Maps</a></li>
+<li><a href="/ppc-google-meta-ads.html">Google &amp; Meta Performance Ads</a></li>
+<li><a href="/website-design-builds.html">Conversion Web Design</a></li>
+<li><a href="/content-marketing.html">Content Marketing &amp; PR</a></li>
+</ul>
+</div>
+<div class="footer-col">
+<h5>Company</h5>
+<ul>
+<li><a href="/">Home</a></li>
+<li><a href="services.html">All Services</a></li>
+<li><a href="why.html">Why Us</a></li>
+<li><a href="process.html">Our Process</a></li>
+<li><a href="team.html">Our Team</a></li>
+<li><a href="blog.html">Blog</a></li>
+<li><a href="contact.html">Contact Us</a></li>
+</ul>
+</div>
+<div class="footer-col">
+<h5>Locations</h5>
+<ul>
+<li><a href="locations.html">All Locations</a></li>
+<li><a href="dharamshala.html">Dharamshala</a></li>
+<li><a href="shimla.html">Shimla</a></li>
+<li><a href="solan.html">Solan</a></li>
+<li><a href="hamirpur.html">Hamirpur</a></li>
+</ul>
+</div>
+</div>
+<div class="container footer-bottom">
+<span>© 2026 Globe Spark Digital Agency. All rights reserved.</span>
+<div class="footer-locations">
+<a href="/locations.html">Kangra base</a>
+<a href="dharamshala.html">Dharamshala</a>
+<a href="shimla.html">Shimla</a>
+<a href="solan.html">Solan</a>
+<a href="hamirpur.html">Hamirpur</a>
+<a href="locations.html">Himachal service areas</a>
+</div>
+</div>
+</footer>
+<script>function toggleMobNav(){const menu=document.querySelector('.nav-menu');const button=document.querySelector('.nav-toggle');if(!menu)return;menu.classList.toggle('open');if(button)button.setAttribute('aria-expanded',String(menu.classList.contains('open')));}</script>
+</body>
+</html>

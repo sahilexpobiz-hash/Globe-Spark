@@ -1,0 +1,86 @@
+/* Shared dropdown enhancements for the Locations and Services navigation menus. */
+.nav-menu .has-dropdown {
+  position: relative;
+}
+
+.nav-menu .has-dropdown > a::after {
+  content: "";
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  margin: 0 0 3px 8px;
+  border-right: 1.5px solid currentColor;
+  border-bottom: 1.5px solid currentColor;
+  transform: rotate(45deg);
+  transition: transform 0.18s ease;
+}
+
+.nav-menu .has-dropdown:hover > a::after,
+.nav-menu .has-dropdown:focus-within > a::after,
+.nav-menu .has-dropdown.is-open > a::after {
+  transform: rotate(225deg);
+}
+
+.nav-menu .has-dropdown:focus-within > .dropdown,
+.nav-menu .has-dropdown.is-open > .dropdown {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.nav-menu .services-dropdown > .dropdown {
+  width: max-content;
+  min-width: 268px;
+  max-width: min(340px, calc(100vw - 24px));
+  max-height: min(70vh, 560px);
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  scrollbar-gutter: stable;
+  z-index: 1300;
+}
+
+.nav-menu .services-dropdown > .dropdown li a {
+  white-space: normal;
+  line-height: 1.35;
+}
+
+.nav-menu .services-dropdown > a.active {
+  color: var(--cobalt, #2563EB);
+}
+
+@media (min-width: 901px) {
+  .nav-menu .services-dropdown > .dropdown {
+    left: 0;
+  }
+}
+
+@media (max-width: 900px) {
+  .nav-menu.open {
+    max-height: calc(100vh - 68px);
+    max-height: calc(100dvh - 68px);
+    overflow-x: hidden;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .nav-menu .services-dropdown > .dropdown {
+    width: 100%;
+    min-width: 0;
+    max-width: none;
+    max-height: none;
+    overflow: visible;
+    padding-bottom: 4px;
+  }
+
+  .nav-menu .services-dropdown > .dropdown li a {
+    width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .nav-menu .has-dropdown > a::after {
+    transition: none;
+  }
+}

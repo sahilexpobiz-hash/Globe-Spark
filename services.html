@@ -1620,6 +1620,8 @@
   ]
 }
   </script>
+  <link rel="stylesheet" href="/service-nav.css">
+  <script src="/service-nav.js" defer></script>
 </head>
 
 <body>
@@ -1668,26 +1670,26 @@
         <img src="https://i.ibb.co/1GKxQwGr/Globe-Spark-Circular-Tech-Badge.png" alt="Globe Spark logo" width="45" height="45" decoding="async">
         <span>Globe Spark</span>
       </a>
-      <nav class="nav-menu">
-        <a href="/">Home</a>
-        <a href="services.html" class="active">Services</a>
-        <a href="why.html">Why Us</a>
-        <a href="process.html">Process</a>
-        <a href="team.html">Team</a>
-        <a href="blog.html">Blog</a>
-        <a href="contact.html">Contact</a>
-        <span class="has-dropdown">
-          <a href="locations.html">Locations</a>
-          <ul class="dropdown">
-            <li><a href="locations.html">All Locations</a></li>
-            <li><a href="dharamshala.html">Dharamshala</a></li>
-            <li><a href="shimla.html">Shimla</a></li>
-            <li><a href="solan.html">Solan</a></li>
-            <li><a href="hamirpur.html">Hamirpur</a></li>
-          </ul>
-        </span>
-        <a class="btn-nav-cta" href="contact.html">Get Free Audit →</a>
-      </nav>
+      <nav aria-label="Primary" class="nav-menu" id="primary-navigation">
+<a href="/">Home</a>
+<div class="has-dropdown services-dropdown"><a aria-haspopup="true" class="active" href="/services.html">Services</a><ul aria-label="Services" class="dropdown"><li><a href="/services.html">All Services</a></li><li><a href="/seo-services.html">Search Engine Optimization (SEO)</a></li><li><a href="/technical-seo-audits.html">Deep-Dive Technical SEO Audits</a></li><li><a href="/content-marketing.html">Content Marketing</a></li><li><a href="/link-outreach-digital-pr.html">Link Outreach &amp; Digital PR</a></li><li><a href="/social-media-strategy.html">Social Media &amp; Distribution Strategy</a></li><li><a href="/local-seo-google-business-profile.html">Local SEO &amp; Google Business Profile</a></li><li><a href="/ppc-google-meta-ads.html">PPC, Google Ads &amp; Meta Media Buying</a></li><li><a href="/website-design-builds.html">Website Design &amp; Builds</a></li><li><a href="/email-marketing-automation.html">Email Marketing &amp; Lifecycle Automation</a></li><li><a href="/conversion-rate-optimization.html">Conversion Rate Optimization (CRO)</a></li><li><a href="/online-reputation-management.html">Online Reputation &amp; Review Management</a></li><li><a href="/analytics-ga4-reporting.html">Analytics, GA4 &amp; Reporting</a></li></ul></div>
+<a href="why.html">Why Us</a>
+<a href="process.html">Process</a>
+<a href="team.html">Team</a>
+<a href="blog.html">Blog</a>
+<a href="contact.html">Contact</a>
+<div class="has-dropdown">
+<a href="locations.html">Locations</a>
+<ul class="dropdown">
+<li><a href="locations.html">All Locations</a></li>
+<li><a href="dharamshala.html">Dharamshala</a></li>
+<li><a href="shimla.html">Shimla</a></li>
+<li><a href="solan.html">Solan</a></li>
+<li><a href="hamirpur.html">Hamirpur</a></li>
+</ul>
+</div>
+<a class="btn-nav-cta" href="contact.html">Get Free Audit →</a>
+</nav>
       <button class="nav-toggle" onclick="toggleMobNav()" aria-label="Menu">
         <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
           <line x1="3" y1="12" x2="21" y2="12" />
@@ -1859,7 +1861,7 @@
               </div>
             </div>
             <div class="card-action-row">
-              <a class="card-link" href="#contact-review">Book SEO Sprint →</a>
+              <a class="card-link" href="/seo-services.html" aria-label="View Search Engine Optimization (SEO) service details">Explore service →</a>
               <span class="card-num">01</span>
             </div>
           </article>
@@ -1894,7 +1896,7 @@
               </div>
             </div>
             <div class="card-action-row">
-              <a class="card-link" href="#contact-review">Get Your Audit →</a>
+              <a class="card-link" href="/technical-seo-audits.html" aria-label="View Deep-Dive Technical SEO Audits service details">Explore service →</a>
               <span class="card-num">02</span>
             </div>
           </article>
@@ -1929,7 +1931,7 @@
               </div>
             </div>
             <div class="card-action-row">
-              <a class="card-link" href="#contact-review">Request Content Plan →</a>
+              <a class="card-link" href="/content-marketing.html" aria-label="View Content Marketing service details">Explore service →</a>
               <span class="card-num">03</span>
             </div>
           </article>
@@ -1964,7 +1966,7 @@
               </div>
             </div>
             <div class="card-action-row">
-              <a class="card-link" href="#contact-review">Explore Link Sprints →</a>
+              <a class="card-link" href="/link-outreach-digital-pr.html" aria-label="View Link Outreach &amp; Digital PR service details">Explore service →</a>
               <span class="card-num">04</span>
             </div>
           </article>
@@ -1999,7 +2001,7 @@
               </div>
             </div>
             <div class="card-action-row">
-              <a class="card-link" href="#contact-review">Scale Social Presence →</a>
+              <a class="card-link" href="/social-media-strategy.html" aria-label="View Social Media &amp; Distribution Strategy service details">Explore service →</a>
               <span class="card-num">05</span>
             </div>
           </article>
@@ -2034,7 +2036,7 @@
               </div>
             </div>
             <div class="card-action-row">
-              <a class="card-link" href="#contact-review">Discuss local SEO →</a>
+              <a class="card-link" href="/local-seo-google-business-profile.html" aria-label="View Local SEO &amp; Google Business Profile service details">Explore service →</a>
               <span class="card-num">06</span>
             </div>
           </article>
@@ -2069,7 +2071,7 @@
               </div>
             </div>
             <div class="card-action-row">
-              <a class="card-link" href="#contact-review">Launch Paid Ads →</a>
+              <a class="card-link" href="/ppc-google-meta-ads.html" aria-label="View PPC, Google Ads &amp; Meta Media Buying service details">Explore service →</a>
               <span class="card-num">07</span>
             </div>
           </article>
@@ -2104,7 +2106,7 @@
               </div>
             </div>
             <div class="card-action-row">
-              <a class="card-link" href="#contact-review">Build New Website →</a>
+              <a class="card-link" href="/website-design-builds.html" aria-label="View Website Design &amp; Builds service details">Explore service →</a>
               <span class="card-num">08</span>
             </div>
           </article>
@@ -2139,7 +2141,7 @@
               </div>
             </div>
             <div class="card-action-row">
-              <a class="card-link" href="#contact-review">Automate Email Funnel →</a>
+              <a class="card-link" href="/email-marketing-automation.html" aria-label="View Email Marketing &amp; Lifecycle Automation service details">Explore service →</a>
               <span class="card-num">09</span>
             </div>
           </article>
@@ -2174,7 +2176,7 @@
               </div>
             </div>
             <div class="card-action-row">
-              <a class="card-link" href="#contact-review">Optimize Conversions →</a>
+              <a class="card-link" href="/conversion-rate-optimization.html" aria-label="View Conversion Rate Optimization (CRO) service details">Explore service →</a>
               <span class="card-num">10</span>
             </div>
           </article>
@@ -2209,7 +2211,7 @@
               </div>
             </div>
             <div class="card-action-row">
-              <a class="card-link" href="#contact-review">Build Brand Trust →</a>
+              <a class="card-link" href="/online-reputation-management.html" aria-label="View Online Reputation &amp; Review Management service details">Explore service →</a>
               <span class="card-num">11</span>
             </div>
           </article>
@@ -2244,7 +2246,7 @@
               </div>
             </div>
             <div class="card-action-row">
-              <a class="card-link" href="#contact-review">Setup Clean Analytics →</a>
+              <a class="card-link" href="/analytics-ga4-reporting.html" aria-label="View Analytics, GA4 &amp; Reporting service details">Explore service →</a>
               <span class="card-num">12</span>
             </div>
           </article>

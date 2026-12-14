@@ -16,6 +16,20 @@ Globe Spark's website describes SEO and digital marketing services for businesse
 - [Contact](https://globe-spark.vercel.app/contact.html): Contact methods and an enquiry form.
 - [Locations](https://globe-spark.vercel.app/locations.html): Directory of service-area pages.
 
+## Individual service pages
+
+- [Search Engine Optimization (SEO)](https://globe-spark.vercel.app/seo-services.html)
+- [Deep-Dive Technical SEO Audits](https://globe-spark.vercel.app/technical-seo-audits.html)
+- [Content Marketing](https://globe-spark.vercel.app/content-marketing.html)
+- [Link Outreach & Digital PR](https://globe-spark.vercel.app/link-outreach-digital-pr.html)
+- [Social Media & Distribution Strategy](https://globe-spark.vercel.app/social-media-strategy.html)
+- [Local SEO & Google Business Profile](https://globe-spark.vercel.app/local-seo-google-business-profile.html)
+- [PPC, Google Ads & Meta Media Buying](https://globe-spark.vercel.app/ppc-google-meta-ads.html)
+- [Website Design & Builds](https://globe-spark.vercel.app/website-design-builds.html)
+- [Email Marketing & Lifecycle Automation](https://globe-spark.vercel.app/email-marketing-automation.html)
+- [Conversion Rate Optimization (CRO)](https://globe-spark.vercel.app/conversion-rate-optimization.html)
+- [Online Reputation & Review Management](https://globe-spark.vercel.app/online-reputation-management.html)
+- [Analytics, GA4 & Reporting](https://globe-spark.vercel.app/analytics-ga4-reporting.html)
 ## Location pages
 
 - [Dharamshala](https://globe-spark.vercel.app/dharamshala.html)
