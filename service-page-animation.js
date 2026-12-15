@@ -48,5 +48,11 @@
       translateY: [12, 0],
       delay: window.anime.stagger(90),
       duration: 520
-    }, '-=320');
+    }, '-=320')
+    .add({
+      targets: '.service-quick-brief',
+      opacity: [0, 1],
+      translateY: [16, 0],
+      duration: 560
+    }, '-=300');
 })();
