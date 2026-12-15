@@ -4,6 +4,66 @@
       "source": "/index.html",
       "destination": "/",
       "permanent": true
+    },
+    {
+      "source": "/seo-services.html",
+      "destination": "/seo-services/",
+      "permanent": true
+    },
+    {
+      "source": "/technical-seo-audits.html",
+      "destination": "/technical-seo/",
+      "permanent": true
+    },
+    {
+      "source": "/content-marketing.html",
+      "destination": "/content-marketing/",
+      "permanent": true
+    },
+    {
+      "source": "/link-outreach-digital-pr.html",
+      "destination": "/off-page-seo/",
+      "permanent": true
+    },
+    {
+      "source": "/social-media-strategy.html",
+      "destination": "/social-media-marketing/",
+      "permanent": true
+    },
+    {
+      "source": "/local-seo-google-business-profile.html",
+      "destination": "/local-seo/",
+      "permanent": true
+    },
+    {
+      "source": "/ppc-google-meta-ads.html",
+      "destination": "/google-ads/",
+      "permanent": true
+    },
+    {
+      "source": "/website-design-builds.html",
+      "destination": "/website-design/",
+      "permanent": true
+    },
+    {
+      "source": "/email-marketing-automation.html",
+      "destination": "/content-marketing/",
+      "permanent": true
+    },
+    {
+      "source": "/conversion-rate-optimization.html",
+      "destination": "/website-design/",
+      "permanent": true
+    },
+    {
+      "source": "/online-reputation-management.html",
+      "destination": "/google-business-profile/",
+      "permanent": true
+    },
+    {
+      "source": "/analytics-ga4-reporting.html",
+      "destination": "/services.html",
+      "permanent": true
     }
   ]
 }
